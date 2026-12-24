@@ -2,7 +2,7 @@
 
 If countries agree to limit AI, how could each check that the others comply? This is a map of 206 problems that still need work, in 12 areas, drawn from [44 documents](references.md).
 
-Conceived and overseen by Dan Parshall, Ph.D., a data scientist, using natural language processing methods together with AI models. This is a beta version, and it is open for community feedback. See [how it was made, and what has not been checked](how-it-was-made.md).
+Conceived and overseen by Dan Parshall, Ph.D., a data scientist, using natural language processing methods together with AI models. This is a beta version. It is public but unindexed, available for community feedback. See [how it was made, and what has not been checked](how-it-was-made.md).
 
 ## Where to start
 
