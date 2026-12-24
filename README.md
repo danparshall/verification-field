@@ -1,6 +1,6 @@
 # Open problems in verifying AI agreements (beta)
 
-If countries agree to limit AI, how could each check that the others comply? This is a map of 206 problems that still need work, in 12 areas, drawn from 44 documents.
+If countries agree to limit AI, how could each check that the others comply? This is a map of 206 problems that still need work, in 12 areas, drawn from [44 documents](references.md).
 
 **This is a draft written by AI models, and no outside specialist has read it.** See [how it was made, and what has not been checked](how-it-was-made.md).
 
@@ -44,6 +44,7 @@ If something here should not be public, please don't open an issue. Write to dan
 ## What is here
 
 - [areas/](areas): the problems, one page for each area
+- [references.md](references.md): the documents behind the list
 - [how-it-was-made.md](how-it-was-made.md): the method, and what has not been checked
 - [site/](site): the same list as web pages, with the data files:
   - [problems.csv](site/problems.csv): one row per problem, with its text and what it bears on
