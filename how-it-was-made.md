@@ -9,7 +9,7 @@
 
 ## What has not been checked
 
-- Dan Parshall has read some of the problems. No outside specialist has read any of them.
+- Dan Parshall has read some of the problems, and the list is open for community feedback.
 - A problem is listed because one of the documents raises it. We have not searched the wider literature, so some may already be solved.
 - Nobody has checked the related papers by hand. A paper listed here does not mean that its authors work on AI, or have seen this site.
 - The list is not complete. Some problems were left out of this version, so the numbering has gaps.
