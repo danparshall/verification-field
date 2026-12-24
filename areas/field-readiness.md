@@ -42,10 +42,10 @@ Verification is a tiny, young field. Sources put it at about 30 to 60 people, mo
 - [AI 2040 Plan A — How You Can Help](https://amododesign.com/ai-verification/plan-a-recommendations/) · Amodo, 2026
 - [An International Agreement to Prevent the Premature Creation of Artificial Superintelligence](https://arxiv.org/abs/2511.10783) · Scher, Abeyta et al., 2025
 - [Compute Verification FAQs](https://nacicankaya.substack.com/p/compute-verification-faqs) · Cankaya, 2026
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
-- Off-Chip Compute Verification · Baker, Friedman, Reuter, Harack, 2026, community discussion paper
+- Off-chip · M.B., A.F., D.R., B.H., 2026, community discussion paper
 - [Open Problems in Technical AI Governance](https://arxiv.org/abs/2407.14981) · Reuel, Bucknall et al., 2025
-- Research Priorities for AI Compute Verification · Petrie, 2026, community discussion paper
+- [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026
+- Workshop · J.P., 2026, community discussion paper
 
 **Related problems**
 
@@ -68,13 +68,13 @@ Verification technology has no existing market and gets little government resear
 
 - [AI 2040 Plan A — How You Can Help](https://amododesign.com/ai-verification/plan-a-recommendations/) · Amodo, 2026
 - [The Compute Verification Post](https://firstscattering.com/p/the-compute-verification-post) · Hausenloy, Li, 2026
-- Research Priorities for AI Compute Verification · Petrie, 2026, community discussion paper
+- [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026
 
 **Also raised in**
 
 - [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797) · Sastry, Heim, … Hadfield et al., 2024
-- Notes on Verification Strategy · Dean, 2026, community discussion paper
 - [Open Problems in Technical AI Governance](https://arxiv.org/abs/2407.14981) · Reuel, Bucknall et al., 2025
+- Strategy · R.D., 2026, community discussion paper
 - [Verification Plan (AI 2040)](https://ai-2040.com/supplements/verification-plan) · Dean, 2026
 - [Verification SITREP (AI 2040 Plan A)](https://amododesign.com/ai-verification/plan-a-sitrep/) · Amodo, 2026
 - [Verification for International AI Governance](https://aigi.ox.ac.uk/publications/verification-for-international-ai-governance/) · Harack, Trager, … Awad et al., 2025
@@ -123,14 +123,14 @@ Verification needs governments and companies that have not yet organized around 
 
 - [AI 2040 Plan A — How You Can Help](https://amododesign.com/ai-verification/plan-a-recommendations/) · Amodo, 2026
 - [The Compute Verification Post](https://firstscattering.com/p/the-compute-verification-post) · Hausenloy, Li, 2026
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
+- Workshop · J.P., 2026, community discussion paper
 
 **Also raised in**
 
 - [All Hands on Deck to Build the Datacenter Lie Detector](https://nacicankaya.substack.com/p/all-hands-on-deck-to-build-the-datacenter) · Cankaya, 2026
 - [Open Problems in Technical AI Governance](https://arxiv.org/abs/2407.14981) · Reuel, Bucknall et al., 2025
+- Proposals · R.D., 2026, community discussion paper
 - [Verification Methods for International AI Agreements](https://arxiv.org/abs/2408.16074) · Wasil, Reed, Miller, Barnett, 2024
-- Verification Proposals · Dean, 2026, community discussion paper
 - [Verification for International AI Governance](https://aigi.ox.ac.uk/publications/verification-for-international-ai-governance/) · Harack, Trager, … Awad et al., 2025
 
 **Related problems**
@@ -155,7 +155,7 @@ One source says research on AI verification is held back partly by a lack of sha
 
 **Read first**
 
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
+- Workshop · J.P., 2026, community discussion paper
 - [The Compute Verification Post](https://firstscattering.com/p/the-compute-verification-post) · Hausenloy, Li, 2026
 - [All Hands on Deck to Build the Datacenter Lie Detector](https://nacicankaya.substack.com/p/all-hands-on-deck-to-build-the-datacenter) · Cankaya, 2026
 
@@ -188,24 +188,24 @@ Many verification mechanisms have been proposed, but it is not settled which cou
 
 - [Verifying International Agreements on AI: Six Layers of Verification for Rules on Large-Scale AI Development and Deployment](https://arxiv.org/abs/2507.15916) · Baker, Kulp, Marks, Brundage, Heim, 2025
 - [Secure, Governable Chips](https://www.cnas.org/publications/reports/secure-governable-chips) · Aarne, Fist, Withers, 2024
-- Research Priorities for AI Compute Verification · Petrie, 2026, community discussion paper
+- [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026
 
 **Also raised in**
 
+- Attestation · Y.M., 2026, community discussion paper
 - [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797) · Sastry, Heim, … Hadfield et al., 2024
 - [Flexible Hardware-Enabled Guarantees, Part I: Overview](https://arxiv.org/abs/2506.15093) · Petrie, Aarne, Ammann, Dalrymple, 2025
 - [Governing Through the Cloud: The Intermediary Role of Compute Providers in AI Regulation](https://arxiv.org/abs/2403.08501) · Heim, Fist, … Zilberman et al., 2024
 - [Hardware-Level Governance of AI Compute: A Feasibility Taxonomy](https://arxiv.org/abs/2604.04712) · Ansari, 2026
 - [How to Catch a GPU](https://arxiv.org/abs/2607.22619) · Koopmanschap, Barten, 2026
 - [Mechanisms to Verify International Agreements About AI Development](https://arxiv.org/abs/2506.15867) · Scher, Thiergart, 2024
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
-- Notes on Verification Strategy · Dean, 2026, community discussion paper
-- Off-Chip Compute Verification · Baker, Friedman, Reuter, Harack, 2026, community discussion paper
+- Memory · D.R., A.K., 2025, community discussion paper
+- Off-chip · M.B., A.F., D.R., B.H., 2026, community discussion paper
 - [Open Problems in Technical AI Governance](https://arxiv.org/abs/2407.14981) · Reuel, Bucknall et al., 2025
-- Prospects for CC based AI Verification in International Contexts · Mühlhäuser, 2026, community discussion paper
-- Verifiable Compute Accounting on Untrusted Hardware using Proof of Memory · Reuter, Karvonen, 2025, community discussion paper
+- Strategy · R.D., 2026, community discussion paper
 - [Verification Methods for International AI Agreements](https://arxiv.org/abs/2408.16074) · Wasil, Reed, Miller, Barnett, 2024
 - [Verification for International AI Governance](https://aigi.ox.ac.uk/publications/verification-for-international-ai-governance/) · Harack, Trager, … Awad et al., 2025
+- Workshop · J.P., 2026, community discussion paper
 
 **Related problems**
 
@@ -239,10 +239,10 @@ Rules can be written that nobody can check. One source finds agreements to prepa
 - [Get Involved in Verification](https://ai-2040.com/supplements/verification-plan/get-involved) · AI 2040, 2026
 - [Hardware-Level Governance of AI Compute: A Feasibility Taxonomy](https://arxiv.org/abs/2604.04712) · Ansari, 2026
 - [How to Catch a GPU](https://arxiv.org/abs/2607.22619) · Koopmanschap, Barten, 2026
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
-- Notes on Verification Strategy · Dean, 2026, community discussion paper
+- Strategy · R.D., 2026, community discussion paper
 - [Verification Plan (AI 2040)](https://ai-2040.com/supplements/verification-plan) · Dean, 2026
 - [Verifying International Agreements on AI: Six Layers of Verification for Rules on Large-Scale AI Development and Deployment](https://arxiv.org/abs/2507.15916) · Baker, Kulp, Marks, Brundage, Heim, 2025
+- Workshop · J.P., 2026, community discussion paper
 
 **Related problems**
 
@@ -279,12 +279,11 @@ Most verification mechanisms have not been built or stress-tested, and none of t
 - [Compute Verification FAQs](https://nacicankaya.substack.com/p/compute-verification-faqs) · Cankaya, 2026
 - [Covert AI Projects (AI 2040)](https://ai-2040.com/supplements/covert-ai-projects) · Halstead, Larsen, 2026
 - [Get Involved in Verification](https://ai-2040.com/supplements/verification-plan/get-involved) · AI 2040, 2026
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
-- Notes on Verification Strategy · Dean, 2026, community discussion paper
 - [Nuclear Arms Control Verification and Lessons for AI Treaties](https://arxiv.org/abs/2304.04123) · Baker, 2023
-- Off-Chip Compute Verification · Baker, Friedman, Reuter, Harack, 2026, community discussion paper
-- Research Priorities for AI Compute Verification · Petrie, 2026, community discussion paper
+- Off-chip · M.B., A.F., D.R., B.H., 2026, community discussion paper
+- [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026
 - [Secure, Governable Chips](https://www.cnas.org/publications/reports/secure-governable-chips) · Aarne, Fist, Withers, 2024
+- Strategy · R.D., 2026, community discussion paper
 - [The Compute Verification Post](https://firstscattering.com/p/the-compute-verification-post) · Hausenloy, Li, 2026
 - [Verification Methods for International AI Agreements](https://arxiv.org/abs/2408.16074) · Wasil, Reed, Miller, Barnett, 2024
 - [Verification Plan (AI 2040)](https://ai-2040.com/supplements/verification-plan) · Dean, 2026
@@ -293,6 +292,7 @@ Most verification mechanisms have not been built or stress-tested, and none of t
 - [Verifying International Agreements on AI: Six Layers of Verification for Rules on Large-Scale AI Development and Deployment](https://arxiv.org/abs/2507.15916) · Baker, Kulp, Marks, Brundage, Heim, 2025
 - [Verifying Restrictions on Frontier AI Research](https://arxiv.org/abs/2606.28694) · Scher, 2026
 - [What Does It Take to Catch a Chinchilla? Verifying Rules on Large-Scale Neural Network Training via Compute Monitoring](https://arxiv.org/abs/2303.11341) · Shavit, 2023
+- Workshop · J.P., 2026, community discussion paper
 
 **Related problems**
 
@@ -310,15 +310,15 @@ Methods need to be tried in real facilities before an agreement relies on them. 
 
 **What progress would look like.** A frontier AI company or government publishes results from a pilot in an operating data center, including problems, costs and failures.
 
-**Status: Posed.** Off-Chip Compute Verification reports no frontier AI company or government actively working to pilot compute verification, and several documents call for pilots. No results from a pilot in an operating data center were found.
+**Status: Posed.** A community discussion paper reports no frontier AI company or government actively working to pilot compute verification, and several documents call for pilots. No results from a pilot in an operating data center were found.
 
 **Bears on:** all about equally
 
 **Read first**
 
-- Notes on Verification Strategy · Dean, 2026, community discussion paper
-- Research Priorities for AI Compute Verification · Petrie, 2026, community discussion paper
-- Off-Chip Compute Verification · Baker, Friedman, Reuter, Harack, 2026, community discussion paper
+- Strategy · R.D., 2026, community discussion paper
+- [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026
+- Off-chip · M.B., A.F., D.R., B.H., 2026, community discussion paper
 
 **Also raised in**
 
@@ -361,7 +361,7 @@ One report says many of its mechanisms are designed for today's technology and t
 
 - [Flexible Hardware-Enabled Guarantees, Part III: International Security Applications](https://arxiv.org/abs/2506.15100) · Aarne, Petrie, 2025
 - [Open Problems in Technical AI Governance](https://arxiv.org/abs/2407.14981) · Reuel, Bucknall et al., 2025
-- Research Priorities for AI Compute Verification · Petrie, 2026, community discussion paper
+- [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026
 - [Verification for International AI Governance](https://aigi.ox.ac.uk/publications/verification-for-international-ai-governance/) · Harack, Trager, … Awad et al., 2025
 
 **Related problems**

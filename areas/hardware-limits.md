@@ -46,16 +46,16 @@ An agreement may need to stop large training runs while AI services continue. Fr
 **Read first**
 
 - [Verification Plan (AI 2040)](https://ai-2040.com/supplements/verification-plan) · Dean, 2026
-- Verification Proposals · Dean, 2026, community discussion paper
+- Proposals · R.D., 2026, community discussion paper
 
 **Also raised in**
 
-- Concrete Verification Projects · Mühlhäuser, 2026, community discussion paper
 - [Get Involved in Verification](https://ai-2040.com/supplements/verification-plan/get-involved) · AI 2040, 2026
 - [Mechanisms to Verify International Agreements About AI Development](https://arxiv.org/abs/2506.15867) · Scher, Thiergart, 2024
-- Notes on Verification Strategy · Dean, 2026, community discussion paper
+- Projects · Y.M., 2026, community discussion paper
 - [Requests for Discussion on AI infrastructure security and AI verification](https://projects.aisecurity.forum/) · AI Security Forum, 2025
-- Research Priorities for AI Compute Verification · Petrie, 2026, community discussion paper
+- [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026
+- Strategy · R.D., 2026, community discussion paper
 - [Verification SITREP (AI 2040 Plan A)](https://amododesign.com/ai-verification/plan-a-sitrep/) · Amodo, 2026
 
 **Related problems**
@@ -87,7 +87,7 @@ Chips that can only run finished models would make an agreement simpler to check
 **Also raised in**
 
 - [AI 2040 Plan A — How You Can Help](https://amododesign.com/ai-verification/plan-a-recommendations/) · Amodo, 2026
-- Research Priorities for AI Compute Verification · Petrie, 2026, community discussion paper
+- [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026
 
 **Related problems**
 
@@ -109,12 +109,12 @@ Fast links between racks matter for training large models efficiently, but much 
 
 **Read first**
 
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
+- Workshop · J.P., 2026, community discussion paper
 - [Mechanisms to Verify International Agreements About AI Development](https://arxiv.org/abs/2506.15867) · Scher, Thiergart, 2024
 
 **Also raised in**
 
-- Verification Proposals · Dean, 2026, community discussion paper
+- Proposals · R.D., 2026, community discussion paper
 - [What Does It Take to Catch a Chinchilla? Verifying Rules on Large-Scale Neural Network Training via Compute Monitoring](https://arxiv.org/abs/2303.11341) · Shavit, 2023
 
 **Related problems**
@@ -140,13 +140,13 @@ An agreement may permit only certain models, code or training runs. One way to h
 
 **Also raised in**
 
-- Concrete Verification Projects · Mühlhäuser, 2026, community discussion paper
 - [Flexible Hardware-Enabled Guarantees, Part II: Technical Options](https://arxiv.org/abs/2506.03409) · Petrie, Aarne, 2025
 - [Flexible Hardware-Enabled Guarantees, Part III: International Security Applications](https://arxiv.org/abs/2506.15100) · Aarne, Petrie, 2025
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
+- Projects · Y.M., 2026, community discussion paper
 - [Secure, Governable Chips](https://www.cnas.org/publications/reports/secure-governable-chips) · Aarne, Fist, Withers, 2024
 - [Verifying International Agreements on AI: Six Layers of Verification for Rules on Large-Scale AI Development and Deployment](https://arxiv.org/abs/2507.15916) · Baker, Kulp, Marks, Brundage, Heim, 2025
 - [Verifying Restrictions on Frontier AI Research](https://arxiv.org/abs/2606.28694) · Scher, 2026
+- Workshop · J.P., 2026, community discussion paper
 
 **Related problems**
 
@@ -271,10 +271,10 @@ Once a chip has been shipped abroad, no widely deployed technology stops an unau
 - [Flexible Hardware-Enabled Guarantees, Part I: Overview](https://arxiv.org/abs/2506.15093) · Petrie, Aarne, Ammann, Dalrymple, 2025
 - [Flexible Hardware-Enabled Guarantees, Part III: International Security Applications](https://arxiv.org/abs/2506.15100) · Aarne, Petrie, 2025
 - [Hardware-Level Governance of AI Compute: A Feasibility Taxonomy](https://arxiv.org/abs/2604.04712) · Ansari, 2026
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
 - [Verification SITREP (AI 2040 Plan A)](https://amododesign.com/ai-verification/plan-a-sitrep/) · Amodo, 2026
 - [Verification for International AI Governance](https://aigi.ox.ac.uk/publications/verification-for-international-ai-governance/) · Harack, Trager, … Awad et al., 2025
 - [Verifying International Agreements on AI: Six Layers of Verification for Rules on Large-Scale AI Development and Deployment](https://arxiv.org/abs/2507.15916) · Baker, Kulp, Marks, Brundage, Heim, 2025
+- Workshop · J.P., 2026, community discussion paper
 
 **Related problems**
 
@@ -419,14 +419,14 @@ A flexHEG (flexible hardware-enabled guarantee) is a proposed tamper-evident dev
 **Also raised in**
 
 - [An International Agreement to Prevent the Premature Creation of Artificial Superintelligence](https://arxiv.org/abs/2511.10783) · Scher, Abeyta et al., 2025
-- Concrete Verification Projects · Mühlhäuser, 2026, community discussion paper
 - [Flexible Hardware-Enabled Guarantees, Part III: International Security Applications](https://arxiv.org/abs/2506.15100) · Aarne, Petrie, 2025
 - [Four Institutions for Governing and Developing Frontier AI](https://arxiv.org/abs/2507.06379) · Belfield, 2025
 - [Get Involved in Verification](https://ai-2040.com/supplements/verification-plan/get-involved) · AI 2040, 2026
 - [Hardware-Level Governance of AI Compute: A Feasibility Taxonomy](https://arxiv.org/abs/2604.04712) · Ansari, 2026
 - [Mechanisms to Verify International Agreements About AI Development](https://arxiv.org/abs/2506.15867) · Scher, Thiergart, 2024
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
+- Projects · Y.M., 2026, community discussion paper
 - [Secure, Governable Chips](https://www.cnas.org/publications/reports/secure-governable-chips) · Aarne, Fist, Withers, 2024
+- Workshop · J.P., 2026, community discussion paper
 
 **Related problems**
 
@@ -508,8 +508,8 @@ Cloud providers can decide who uses their computers and how much, so they are a 
 **Also raised in**
 
 - [Hardware-Level Governance of AI Compute: A Feasibility Taxonomy](https://arxiv.org/abs/2604.04712) · Ansari, 2026
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
 - [Verification for International AI Governance](https://aigi.ox.ac.uk/publications/verification-for-international-ai-governance/) · Harack, Trager, … Awad et al., 2025
+- Workshop · J.P., 2026, community discussion paper
 
 **Related problems**
 
@@ -662,7 +662,7 @@ If chips or data centres may run only approved work, someone must decide what is
 **Read first**
 
 - [Verification SITREP (AI 2040 Plan A)](https://amododesign.com/ai-verification/plan-a-sitrep/) · Amodo, 2026
-- Off-Chip Compute Verification · Baker, Friedman, Reuter, Harack, 2026, community discussion paper
+- Off-chip · M.B., A.F., D.R., B.H., 2026, community discussion paper
 - [Verification Plan (AI 2040)](https://ai-2040.com/supplements/verification-plan) · Dean, 2026
 
 **Also raised in**
@@ -784,9 +784,9 @@ Controls built into chips take effect only after new chips are designed, made an
 
 - [Hardware-Enabled Governance Mechanisms](https://www.rand.org/pubs/working_papers/WRA3056-1.html) · Kulp et al., 2024
 - [Mechanisms to Verify International Agreements About AI Development](https://arxiv.org/abs/2506.15867) · Scher, Thiergart, 2024
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
-- Research Priorities for AI Compute Verification · Petrie, 2026, community discussion paper
+- [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026
 - [Secure, Governable Chips](https://www.cnas.org/publications/reports/secure-governable-chips) · Aarne, Fist, Withers, 2024
+- Workshop · J.P., 2026, community discussion paper
 
 **Related problems**
 

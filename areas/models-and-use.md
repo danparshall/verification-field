@@ -60,9 +60,9 @@ Many possible rules on AI rely on evaluations: tests of what a model can do and 
 - [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797) · Sastry, Heim, … Hadfield et al., 2024
 - [Flexible Hardware-Enabled Guarantees, Part III: International Security Applications](https://arxiv.org/abs/2506.15100) · Aarne, Petrie, 2025
 - [Four Institutions for Governing and Developing Frontier AI](https://arxiv.org/abs/2507.06379) · Belfield, 2025
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
 - [Verifying International Agreements on AI: Six Layers of Verification for Rules on Large-Scale AI Development and Deployment](https://arxiv.org/abs/2507.15916) · Baker, Kulp, Marks, Brundage, Heim, 2025
 - [Verifying Restrictions on Frontier AI Research](https://arxiv.org/abs/2606.28694) · Scher, 2026
+- Workshop · J.P., 2026, community discussion paper
 
 **Related problems**
 
@@ -91,10 +91,10 @@ An agreement may require showing that a model lacks a dangerous ability. A test 
 
 - [Compute Verification FAQs](https://nacicankaya.substack.com/p/compute-verification-faqs) · Cankaya, 2026
 - [Flexible Hardware-Enabled Guarantees, Part III: International Security Applications](https://arxiv.org/abs/2506.15100) · Aarne, Petrie, 2025
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
 - [Open Problems in Technical AI Governance](https://arxiv.org/abs/2407.14981) · Reuel, Bucknall et al., 2025
-- Research Priorities for AI Compute Verification · Petrie, 2026, community discussion paper
+- [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026
 - [Verifying Restrictions on Frontier AI Research](https://arxiv.org/abs/2606.28694) · Scher, 2026
+- Workshop · J.P., 2026, community discussion paper
 
 **Related problems**
 
@@ -154,12 +154,12 @@ A developer could test one model and then run another, or remove safety training
 
 - [Flexible Hardware-Enabled Guarantees, Part III: International Security Applications](https://arxiv.org/abs/2506.15100) · Aarne, Petrie, 2025
 - [Mechanisms to Verify International Agreements About AI Development](https://arxiv.org/abs/2506.15867) · Scher, Thiergart, 2024
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
-- Research Priorities for AI Compute Verification · Petrie, 2026, community discussion paper
+- Memory · D.R., A.K., 2025, community discussion paper
+- [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026
 - [The Compute Verification Post](https://firstscattering.com/p/the-compute-verification-post) · Hausenloy, Li, 2026
-- Verifiable Compute Accounting on Untrusted Hardware using Proof of Memory · Reuter, Karvonen, 2025, community discussion paper
 - [Verification SITREP (AI 2040 Plan A)](https://amododesign.com/ai-verification/plan-a-sitrep/) · Amodo, 2026
 - [Verifying International Agreements on AI: Six Layers of Verification for Rules on Large-Scale AI Development and Deployment](https://arxiv.org/abs/2507.15916) · Baker, Kulp, Marks, Brundage, Heim, 2025
+- Workshop · J.P., 2026, community discussion paper
 
 **Related problems**
 
@@ -218,7 +218,7 @@ A safety case is a structured argument that a training run or model is acceptabl
 
 - [Mechanisms to Verify International Agreements About AI Development](https://arxiv.org/abs/2506.15867) · Scher, Thiergart, 2024
 - [Verification Plan (AI 2040)](https://ai-2040.com/supplements/verification-plan) · Dean, 2026
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
+- Workshop · J.P., 2026, community discussion paper
 
 **Also raised in**
 
@@ -317,16 +317,16 @@ Rules may forbid training on some data, such as dangerous biological data, or li
 - [Flexible Hardware-Enabled Guarantees, Part III: International Security Applications](https://arxiv.org/abs/2506.15100) · Aarne, Petrie, 2025
 - [Governing Through the Cloud: The Intermediary Role of Compute Providers in AI Regulation](https://arxiv.org/abs/2403.08501) · Heim, Fist, … Zilberman et al., 2024
 - [Mechanisms to Verify International Agreements About AI Development](https://arxiv.org/abs/2506.15867) · Scher, Thiergart, 2024
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
+- Proposals · R.D., 2026, community discussion paper
 - [Proving the Negative](https://warontherocks.com/proving-the-negative-three-warnings-from-arms-control-for-the-age-of-ai/) · Daley, 2026
 - [Requests for Discussion on AI infrastructure security and AI verification](https://projects.aisecurity.forum/) · AI Security Forum, 2025
-- Research Priorities for AI Compute Verification · Petrie, 2026, community discussion paper
+- [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026
 - [Secure, Governable Chips](https://www.cnas.org/publications/reports/secure-governable-chips) · Aarne, Fist, Withers, 2024
 - [The Compute Verification Post](https://firstscattering.com/p/the-compute-verification-post) · Hausenloy, Li, 2026
-- Verification Proposals · Dean, 2026, community discussion paper
 - [Verification SITREP (AI 2040 Plan A)](https://amododesign.com/ai-verification/plan-a-sitrep/) · Amodo, 2026
 - [Verifying International Agreements on AI: Six Layers of Verification for Rules on Large-Scale AI Development and Deployment](https://arxiv.org/abs/2507.15916) · Baker, Kulp, Marks, Brundage, Heim, 2025
 - [Verifying Restrictions on Frontier AI Research](https://arxiv.org/abs/2606.28694) · Scher, 2026
+- Workshop · J.P., 2026, community discussion paper
 
 **Related problems**
 
@@ -453,10 +453,10 @@ A permitted model can still be used for weapons work or banned AI research. Many
 - [An International Agreement to Prevent the Premature Creation of Artificial Superintelligence](https://arxiv.org/abs/2511.10783) · Scher, Abeyta et al., 2025
 - [Computing Power and the Governance of Artificial Intelligence](https://arxiv.org/abs/2402.08797) · Sastry, Heim, … Hadfield et al., 2024
 - [Covert AI Projects (AI 2040)](https://ai-2040.com/supplements/covert-ai-projects) · Halstead, Larsen, 2026
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
 - [Verification Methods for International AI Agreements](https://arxiv.org/abs/2408.16074) · Wasil, Reed, Miller, Barnett, 2024
 - [Verifying Restrictions on Frontier AI Research](https://arxiv.org/abs/2606.28694) · Scher, 2026
 - [What Does It Take to Catch a Chinchilla? Verifying Rules on Large-Scale Neural Network Training via Compute Monitoring](https://arxiv.org/abs/2303.11341) · Shavit, 2023
+- Workshop · J.P., 2026, community discussion paper
 
 **Related problems**
 
@@ -519,7 +519,7 @@ One source says organizations are adopting AI systems faster than security teams
 
 **Also raised in**
 
-- Towards neutral, safe, mutually-trusted compute · Mühlhäuser, 2026, community discussion paper
+- Neutrality · Y.M., 2026, community discussion paper
 
 **Related problems**
 
@@ -835,11 +835,11 @@ A permitted model can still be used for banned work, such as weapons work or AI 
 
 - [A System Overview for Near-Term, Low-Trust AI Compute Verification](https://www.lesswrong.com/posts/fgvmKqRGvBteKeDoc/a-system-overview-for-near-term-low-trust-ai-compute) · Cankaya, 2026
 - [An International Agreement to Prevent the Premature Creation of Artificial Superintelligence](https://arxiv.org/abs/2511.10783) · Scher, Abeyta et al., 2025
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
-- Research Priorities for AI Compute Verification · Petrie, 2026, community discussion paper
+- [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026
 - [Verification Plan (AI 2040)](https://ai-2040.com/supplements/verification-plan) · Dean, 2026
 - [Verification for International AI Governance](https://aigi.ox.ac.uk/publications/verification-for-international-ai-governance/) · Harack, Trager, … Awad et al., 2025
 - [Verifying Restrictions on Frontier AI Research](https://arxiv.org/abs/2606.28694) · Scher, 2026
+- Workshop · J.P., 2026, community discussion paper
 
 **Related problems**
 

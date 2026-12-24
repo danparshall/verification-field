@@ -40,23 +40,23 @@ A backdoor is a hidden flaw put into a chip on purpose. It could let a chip give
 
 **Read first**
 
-- Towards neutral, safe, mutually-trusted compute · Mühlhäuser, 2026, community discussion paper
+- Neutrality · Y.M., 2026, community discussion paper
 - [A System Overview for Near-Term, Low-Trust AI Compute Verification](https://www.lesswrong.com/posts/fgvmKqRGvBteKeDoc/a-system-overview-for-near-term-low-trust-ai-compute) · Cankaya, 2026
 - [Verifiable Semiconductor Manufacturing](https://aigi.ox.ac.uk/publications/verifiable-semiconductor-manufacturing/) · Ilhan, Withers, Gietz, Harack, 2026
 
 **Also raised in**
 
 - [AI 2040 Plan A — How You Can Help](https://amododesign.com/ai-verification/plan-a-recommendations/) · Amodo, 2026
-- Concrete Verification Projects · Mühlhäuser, 2026, community discussion paper
+- Attestation · Y.M., 2026, community discussion paper
 - [Flexible Hardware-Enabled Guarantees, Part II: Technical Options](https://arxiv.org/abs/2506.03409) · Petrie, Aarne, 2025
 - [Flexible Hardware-Enabled Guarantees, Part III: International Security Applications](https://arxiv.org/abs/2506.15100) · Aarne, Petrie, 2025
 - [Hardware-Level Governance of AI Compute: A Feasibility Taxonomy](https://arxiv.org/abs/2604.04712) · Ansari, 2026
 - [Mechanisms to Verify International Agreements About AI Development](https://arxiv.org/abs/2506.15867) · Scher, Thiergart, 2024
-- Prospects for CC based AI Verification in International Contexts · Mühlhäuser, 2026, community discussion paper
+- Projects · Y.M., 2026, community discussion paper
+- Proposals · R.D., 2026, community discussion paper
 - [Requests for Discussion on AI infrastructure security and AI verification](https://projects.aisecurity.forum/) · AI Security Forum, 2025
-- Research Priorities for AI Compute Verification · Petrie, 2026, community discussion paper
+- [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026
 - [Secure, Governable Chips](https://www.cnas.org/publications/reports/secure-governable-chips) · Aarne, Fist, Withers, 2024
-- Verification Proposals · Dean, 2026, community discussion paper
 - [Verification for International AI Governance](https://aigi.ox.ac.uk/publications/verification-for-international-ai-governance/) · Harack, Trager, … Awad et al., 2025
 - [Verifying International Agreements on AI: Six Layers of Verification for Rules on Large-Scale AI Development and Deployment](https://arxiv.org/abs/2507.15916) · Baker, Kulp, Marks, Brundage, Heim, 2025
 - [What Does It Take to Catch a Chinchilla? Verifying Rules on Large-Scale Neural Network Training via Compute Monitoring](https://arxiv.org/abs/2303.11341) · Shavit, 2023
@@ -99,19 +99,19 @@ A verifier may hold a chip and its published design, yet have no proof that the 
 
 **Also raised in**
 
-- Concrete Verification Projects · Mühlhäuser, 2026, community discussion paper
+- Attestation · Y.M., 2026, community discussion paper
 - [Flexible Hardware-Enabled Guarantees, Part II: Technical Options](https://arxiv.org/abs/2506.03409) · Petrie, Aarne, 2025
 - [Flexible Hardware-Enabled Guarantees, Part III: International Security Applications](https://arxiv.org/abs/2506.15100) · Aarne, Petrie, 2025
 - [Four Institutions for Governing and Developing Frontier AI](https://arxiv.org/abs/2507.06379) · Belfield, 2025
 - [Mechanisms to Verify International Agreements About AI Development](https://arxiv.org/abs/2506.15867) · Scher, Thiergart, 2024
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
+- Neutrality · Y.M., 2026, community discussion paper
 - [Nuclear Arms Control Verification and Lessons for AI Treaties](https://arxiv.org/abs/2304.04123) · Baker, 2023
-- Off-Chip Compute Verification · Baker, Friedman, Reuter, Harack, 2026, community discussion paper
-- Prospects for CC based AI Verification in International Contexts · Mühlhäuser, 2026, community discussion paper
+- Off-chip · M.B., A.F., D.R., B.H., 2026, community discussion paper
+- Projects · Y.M., 2026, community discussion paper
 - [Requests for Discussion on AI infrastructure security and AI verification](https://projects.aisecurity.forum/) · AI Security Forum, 2025
-- Towards neutral, safe, mutually-trusted compute · Mühlhäuser, 2026, community discussion paper
 - [Verification SITREP (AI 2040 Plan A)](https://amododesign.com/ai-verification/plan-a-sitrep/) · Amodo, 2026
 - [Verifying International Agreements on AI: Six Layers of Verification for Rules on Large-Scale AI Development and Deployment](https://arxiv.org/abs/2507.15916) · Baker, Kulp, Marks, Brundage, Heim, 2025
+- Workshop · J.P., 2026, community discussion paper
 
 **Related problems**
 
@@ -150,7 +150,7 @@ An agreement may require AI chips to carry certain design features, or forbid ot
 
 **Also raised in**
 
-- Research Priorities for AI Compute Verification · Petrie, 2026, community discussion paper
+- [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026
 - [Verifying International Agreements on AI: Six Layers of Verification for Rules on Large-Scale AI Development and Deployment](https://arxiv.org/abs/2507.15916) · Baker, Kulp, Marks, Brundage, Heim, 2025
 
 **Related problems**
@@ -185,9 +185,9 @@ Rival parties may not trust each other's chip designers and factories. One answe
 
 **Also raised in**
 
+- Attestation · Y.M., 2026, community discussion paper
 - [Flexible Hardware-Enabled Guarantees, Part I: Overview](https://arxiv.org/abs/2506.15093) · Petrie, Aarne, Ammann, Dalrymple, 2025
-- Off-Chip Compute Verification · Baker, Friedman, Reuter, Harack, 2026, community discussion paper
-- Prospects for CC based AI Verification in International Contexts · Mühlhäuser, 2026, community discussion paper
+- Off-chip · M.B., A.F., D.R., B.H., 2026, community discussion paper
 - [Verifiable Semiconductor Manufacturing](https://aigi.ox.ac.uk/publications/verifiable-semiconductor-manufacturing/) · Ilhan, Withers, Gietz, Harack, 2026
 - [Verifying International Agreements on AI: Six Layers of Verification for Rules on Large-Scale AI Development and Deployment](https://arxiv.org/abs/2507.15916) · Baker, Kulp, Marks, Brundage, Heim, 2025
 
@@ -205,13 +205,13 @@ If a chip's design is public, a party that distrusts the maker can look for back
 
 **What progress would look like.** A security chip is made on a high-quality process with all its design files, from source code to final layout, published.
 
-**Status: Started.** Partly open security chip designs such as OpenTitan, Cramium and Tropic Square exist, as Towards Neutral, Safe, Mutually-Trusted Compute describes. Their final layouts and some other details stay closed, so outsiders cannot check the full path from source code to finished chip.
+**Status: Started.** Partly open security chip designs such as OpenTitan, Cramium and Tropic Square exist, as a community discussion paper describes. Their final layouts and some other details stay closed, so outsiders cannot check the full path from source code to finished chip.
 
 **Bears on:** tooling
 
 **Read first**
 
-- Towards neutral, safe, mutually-trusted compute · Mühlhäuser, 2026, community discussion paper
+- Neutrality · Y.M., 2026, community discussion paper
 - [Flexible Hardware-Enabled Guarantees, Part II: Technical Options](https://arxiv.org/abs/2506.03409) · Petrie, Aarne, 2025
 
 **Also raised in**
@@ -238,14 +238,14 @@ One source says verification hardware can be trusted only if someone can audit i
 
 **What progress would look like.** A pilot lab publishes a chip or firmware evaluation that experts from two rival states both accept.
 
-**Status: Posed.** The AI Security Forum's Requests for Discussion and Concrete Verification Projects recommend a prototype modelled on the UK's Huawei evaluation centre. No such lab for AI verification is reported, nor a plan for getting rival states to accept its findings.
+**Status: Posed.** The AI Security Forum's Requests for Discussion and a community discussion paper recommend a prototype modelled on the UK's Huawei evaluation centre. No such lab for AI verification is reported, nor a plan for getting rival states to accept its findings.
 
 **Bears on:** tooling
 
 **Read first**
 
 - [Requests for Discussion on AI infrastructure security and AI verification](https://projects.aisecurity.forum/) · AI Security Forum, 2025
-- Concrete Verification Projects · Mühlhäuser, 2026, community discussion paper
+- Projects · Y.M., 2026, community discussion paper
 
 **Related problems**
 
@@ -340,16 +340,16 @@ A chip can sign reports with a secret key, showing which chip they came from. An
 
 **Read first**
 
-- Prospects for CC based AI Verification in International Contexts · Mühlhäuser, 2026, community discussion paper
+- Attestation · Y.M., 2026, community discussion paper
 - [AI Security Priorities: A Field-Wide Agenda](https://arxiv.org/abs/2607.26069) · Gekker, Nevo et al., 2026
-- Towards neutral, safe, mutually-trusted compute · Mühlhäuser, 2026, community discussion paper
+- Neutrality · Y.M., 2026, community discussion paper
 
 **Also raised in**
 
 - [Flexible Hardware-Enabled Guarantees, Part II: Technical Options](https://arxiv.org/abs/2506.03409) · Petrie, Aarne, 2025
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
 - [Secure, Governable Chips](https://www.cnas.org/publications/reports/secure-governable-chips) · Aarne, Fist, Withers, 2024
 - [Verifying International Agreements on AI: Six Layers of Verification for Rules on Large-Scale AI Development and Deployment](https://arxiv.org/abs/2507.15916) · Baker, Kulp, Marks, Brundage, Heim, 2025
+- Workshop · J.P., 2026, community discussion paper
 
 **Related problems**
 
@@ -383,10 +383,10 @@ A verifier wants a signed report that covers everything relevant on a chip: its 
 **Also raised in**
 
 - [Hardware-Enabled Governance Mechanisms](https://www.rand.org/pubs/working_papers/WRA3056-1.html) · Kulp et al., 2024
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
 - [Secure, Governable Chips](https://www.cnas.org/publications/reports/secure-governable-chips) · Aarne, Fist, Withers, 2024
 - [Verifying Restrictions on Frontier AI Research](https://arxiv.org/abs/2606.28694) · Scher, 2026
 - [What Does It Take to Catch a Chinchilla? Verifying Rules on Large-Scale Neural Network Training via Compute Monitoring](https://arxiv.org/abs/2303.11341) · Shavit, 2023
+- Workshop · J.P., 2026, community discussion paper
 
 **Related problems**
 
@@ -415,7 +415,7 @@ Confidential computing runs work in a protected part of a chip, hides code and d
 
 **Read first**
 
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
+- Workshop · J.P., 2026, community discussion paper
 - [AI Security Priorities: A Field-Wide Agenda](https://arxiv.org/abs/2607.26069) · Gekker, Nevo et al., 2026
 - [Verifying International Agreements on AI: Six Layers of Verification for Rules on Large-Scale AI Development and Deployment](https://arxiv.org/abs/2507.15916) · Baker, Kulp, Marks, Brundage, Heim, 2025
 
@@ -449,7 +449,7 @@ Some chips can run work in a protected area, called a trusted execution environm
 
 **What progress would look like.** A published attestation format is supported by at least two chipmakers' products and can be checked by one open tool.
 
-**Status: Analyzed.** Notes from a near-term verification workshop compare ways to bridge Chinese and Western report systems, including a neutral body re-issuing reports, and find all of them difficult. No shared format or open checking tool working across two chipmakers' products is shown.
+**Status: Analyzed.** Notes from a community workshop compare ways to bridge Chinese and Western report systems, including a neutral body re-issuing reports, and find all of them difficult. No shared format or open checking tool working across two chipmakers' products is shown.
 
 **Bears on:** tooling
 
@@ -457,7 +457,7 @@ Some chips can run work in a protected area, called a trusted execution environm
 
 - [AI Security Priorities: A Field-Wide Agenda](https://arxiv.org/abs/2607.26069) · Gekker, Nevo et al., 2026
 - [Open Problems in Technical AI Governance](https://arxiv.org/abs/2407.14981) · Reuel, Bucknall et al., 2025
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
+- Workshop · J.P., 2026, community discussion paper
 
 **Related problems**
 
@@ -520,7 +520,7 @@ A country may want its AI work kept secret, yet be able to prove later exactly a
 
 **Also raised in**
 
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
+- Workshop · J.P., 2026, community discussion paper
 
 **Related problems**
 
@@ -626,8 +626,8 @@ Confidential computing runs work in a protected part of a chip and can give a si
 
 **Read first**
 
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
-- Concrete Verification Projects · Mühlhäuser, 2026, community discussion paper
+- Workshop · J.P., 2026, community discussion paper
+- Projects · Y.M., 2026, community discussion paper
 - [Hardware-Level Governance of AI Compute: A Feasibility Taxonomy](https://arxiv.org/abs/2604.04712) · Ansari, 2026
 
 **Also raised in**

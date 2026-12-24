@@ -71,15 +71,15 @@ AI chips often fail, and every repair opens the enclosure and gives a chance to 
 **Read first**
 
 - [Requests for Discussion on AI infrastructure security and AI verification](https://projects.aisecurity.forum/) · AI Security Forum, 2025
-- Concrete Verification Projects · Mühlhäuser, 2026, community discussion paper
+- Projects · Y.M., 2026, community discussion paper
 
 **Also raised in**
 
 - [Flexible Hardware-Enabled Guarantees, Part II: Technical Options](https://arxiv.org/abs/2506.03409) · Petrie, Aarne, 2025
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
-- Towards neutral, safe, mutually-trusted compute · Mühlhäuser, 2026, community discussion paper
+- Neutrality · Y.M., 2026, community discussion paper
 - [Verification for International AI Governance](https://aigi.ox.ac.uk/publications/verification-for-international-ai-governance/) · Harack, Trager, … Awad et al., 2025
 - [Verifying International Agreements on AI: Six Layers of Verification for Rules on Large-Scale AI Development and Deployment](https://arxiv.org/abs/2507.15916) · Baker, Kulp, Marks, Brundage, Heim, 2025
+- Workshop · J.P., 2026, community discussion paper
 
 **Related problems**
 
@@ -105,15 +105,15 @@ Containing an AI cluster physically could ensure that nothing enters or leaves u
 **Read first**
 
 - [Requests for Discussion on AI infrastructure security and AI verification](https://projects.aisecurity.forum/) · AI Security Forum, 2025
-- Concrete Verification Projects · Mühlhäuser, 2026, community discussion paper
+- Projects · Y.M., 2026, community discussion paper
 
 **Also raised in**
 
 - [A System Overview for Near-Term, Low-Trust AI Compute Verification](https://www.lesswrong.com/posts/fgvmKqRGvBteKeDoc/a-system-overview-for-near-term-low-trust-ai-compute) · Cankaya, 2026
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
-- Research Priorities for AI Compute Verification · Petrie, 2026, community discussion paper
-- Towards neutral, safe, mutually-trusted compute · Mühlhäuser, 2026, community discussion paper
+- Neutrality · Y.M., 2026, community discussion paper
+- [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026
 - [Verification for International AI Governance](https://aigi.ox.ac.uk/publications/verification-for-international-ai-governance/) · Harack, Trager, … Awad et al., 2025
+- Workshop · J.P., 2026, community discussion paper
 
 **Related problems**
 
@@ -136,25 +136,25 @@ Many checking schemes assume a facility that rival parties all trust to repeat c
 
 **What progress would look like.** A published facility design states who controls and monitors each part, its cost and unsolved security problems, and is attack-tested by both sides.
 
-**Status: Analyzed.** Shavit (2023) and Harack et al. (2025) sketch neutral facilities, and Towards Neutral, Safe, Mutually-Trusted Compute compares ways to divide control. No costed full design or attack test by both sides has been published.
+**Status: Analyzed.** Shavit (2023) and Harack et al. (2025) sketch neutral facilities, and a community discussion paper compares ways to divide control. No costed full design or attack test by both sides has been published.
 
 **Bears on:** tooling
 
 **Read first**
 
-- Towards neutral, safe, mutually-trusted compute · Mühlhäuser, 2026, community discussion paper
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
+- Neutrality · Y.M., 2026, community discussion paper
+- Workshop · J.P., 2026, community discussion paper
 
 **Also raised in**
 
 - [A System Overview for Near-Term, Low-Trust AI Compute Verification](https://www.lesswrong.com/posts/fgvmKqRGvBteKeDoc/a-system-overview-for-near-term-low-trust-ai-compute) · Cankaya, 2026
 - [AI Verification: Infrastructure for Prosperity, Governance, and Peace](https://www.lawfaremedia.org/article/ai-verification--infrastructure-for-prosperity--governance--and-peace) · Harack, 2026
-- Concrete Verification Projects · Mühlhäuser, 2026, community discussion paper
 - [Mechanisms to Verify International Agreements About AI Development](https://arxiv.org/abs/2506.15867) · Scher, Thiergart, 2024
-- Off-Chip Compute Verification · Baker, Friedman, Reuter, Harack, 2026, community discussion paper
+- Memory · D.R., A.K., 2025, community discussion paper
+- Off-chip · M.B., A.F., D.R., B.H., 2026, community discussion paper
 - [Open Problems in Technical AI Governance](https://arxiv.org/abs/2407.14981) · Reuel, Bucknall et al., 2025
+- Projects · Y.M., 2026, community discussion paper
 - [Requests for Discussion on AI infrastructure security and AI verification](https://projects.aisecurity.forum/) · AI Security Forum, 2025
-- Verifiable Compute Accounting on Untrusted Hardware using Proof of Memory · Reuter, Karvonen, 2025, community discussion paper
 - [Verification for International AI Governance](https://aigi.ox.ac.uk/publications/verification-for-international-ai-governance/) · Harack, Trager, … Awad et al., 2025
 - [Verifying International Agreements on AI: Six Layers of Verification for Rules on Large-Scale AI Development and Deployment](https://arxiv.org/abs/2507.15916) · Baker, Kulp, Marks, Brundage, Heim, 2025
 - [What Does It Take to Catch a Chinchilla? Verifying Rules on Large-Scale Neural Network Training via Compute Monitoring](https://arxiv.org/abs/2303.11341) · Shavit, 2023
@@ -188,11 +188,11 @@ One way to check declared work is to repeat a random sample of it on a separate 
 
 - [AI 2040 Plan A — How You Can Help](https://amododesign.com/ai-verification/plan-a-recommendations/) · Amodo, 2026
 - [Get Involved in Verification](https://ai-2040.com/supplements/verification-plan/get-involved) · AI 2040, 2026
-- Off-Chip Compute Verification · Baker, Friedman, Reuter, Harack, 2026, community discussion paper
+- Off-chip · M.B., A.F., D.R., B.H., 2026, community discussion paper
+- Proposals · R.D., 2026, community discussion paper
 - [Requests for Discussion on AI infrastructure security and AI verification](https://projects.aisecurity.forum/) · AI Security Forum, 2025
-- Research Priorities for AI Compute Verification · Petrie, 2026, community discussion paper
+- [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026
 - [Verification Plan (AI 2040)](https://ai-2040.com/supplements/verification-plan) · Dean, 2026
-- Verification Proposals · Dean, 2026, community discussion paper
 - [Verifying International Agreements on AI: Six Layers of Verification for Rules on Large-Scale AI Development and Deployment](https://arxiv.org/abs/2507.15916) · Baker, Kulp, Marks, Brundage, Heim, 2025
 
 **Related problems**
@@ -226,7 +226,7 @@ To check what a developer ran, a trusted cluster (a set of chips that both parti
 
 **Read first**
 
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
+- Workshop · J.P., 2026, community discussion paper
 - [What Does It Take to Catch a Chinchilla? Verifying Rules on Large-Scale Neural Network Training via Compute Monitoring](https://arxiv.org/abs/2303.11341) · Shavit, 2023
 
 **Related problems**
@@ -256,20 +256,20 @@ A network tap copies, samples or fingerprints (hashes) the data moving between m
 **Read first**
 
 - [Get Involved in Verification](https://ai-2040.com/supplements/verification-plan/get-involved) · AI 2040, 2026
-- Concrete Verification Projects · Mühlhäuser, 2026, community discussion paper
+- Projects · Y.M., 2026, community discussion paper
 
 **Also raised in**
 
 - [A System Overview for Near-Term, Low-Trust AI Compute Verification](https://www.lesswrong.com/posts/fgvmKqRGvBteKeDoc/a-system-overview-for-near-term-low-trust-ai-compute) · Cankaya, 2026
 - [All Hands on Deck to Build the Datacenter Lie Detector](https://nacicankaya.substack.com/p/all-hands-on-deck-to-build-the-datacenter) · Cankaya, 2026
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
-- Off-Chip Compute Verification · Baker, Friedman, Reuter, Harack, 2026, community discussion paper
+- Off-chip · M.B., A.F., D.R., B.H., 2026, community discussion paper
 - [Requests for Discussion on AI infrastructure security and AI verification](https://projects.aisecurity.forum/) · AI Security Forum, 2025
-- Research Priorities for AI Compute Verification · Petrie, 2026, community discussion paper
+- [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026
 - [Verification Plan (AI 2040)](https://ai-2040.com/supplements/verification-plan) · Dean, 2026
 - [Verification SITREP (AI 2040 Plan A)](https://amododesign.com/ai-verification/plan-a-sitrep/) · Amodo, 2026
 - [Verification for International AI Governance](https://aigi.ox.ac.uk/publications/verification-for-international-ai-governance/) · Harack, Trager, … Awad et al., 2025
 - [Verifying International Agreements on AI: Six Layers of Verification for Rules on Large-Scale AI Development and Deployment](https://arxiv.org/abs/2507.15916) · Baker, Kulp, Marks, Brundage, Heim, 2025
+- Workshop · J.P., 2026, community discussion paper
 
 **Related problems**
 
@@ -301,10 +301,10 @@ A network tap records the data passing in and out of an AI cluster, for example 
 
 **Also raised in**
 
+- Proposals · R.D., 2026, community discussion paper
 - [Requests for Discussion on AI infrastructure security and AI verification](https://projects.aisecurity.forum/) · AI Security Forum, 2025
-- Research Priorities for AI Compute Verification · Petrie, 2026, community discussion paper
+- [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026
 - [Verification Plan (AI 2040)](https://ai-2040.com/supplements/verification-plan) · Dean, 2026
-- Verification Proposals · Dean, 2026, community discussion paper
 - [Verification SITREP (AI 2040 Plan A)](https://amododesign.com/ai-verification/plan-a-sitrep/) · Amodo, 2026
 
 **Related problems**
@@ -331,16 +331,16 @@ Analog sensors measure power or other physical signals from AI chips. Placed nea
 
 **Read first**
 
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
-- Concrete Verification Projects · Mühlhäuser, 2026, community discussion paper
+- Workshop · J.P., 2026, community discussion paper
+- Projects · Y.M., 2026, community discussion paper
 
 **Also raised in**
 
 - [A System Overview for Near-Term, Low-Trust AI Compute Verification](https://www.lesswrong.com/posts/fgvmKqRGvBteKeDoc/a-system-overview-for-near-term-low-trust-ai-compute) · Cankaya, 2026
 - [Mechanisms to Verify International Agreements About AI Development](https://arxiv.org/abs/2506.15867) · Scher, Thiergart, 2024
-- Off-Chip Compute Verification · Baker, Friedman, Reuter, Harack, 2026, community discussion paper
+- Off-chip · M.B., A.F., D.R., B.H., 2026, community discussion paper
 - [Requests for Discussion on AI infrastructure security and AI verification](https://projects.aisecurity.forum/) · AI Security Forum, 2025
-- Research Priorities for AI Compute Verification · Petrie, 2026, community discussion paper
+- [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026
 - [Verifying International Agreements on AI: Six Layers of Verification for Rules on Large-Scale AI Development and Deployment](https://arxiv.org/abs/2507.15916) · Baker, Kulp, Marks, Brundage, Heim, 2025
 
 **Related problems**
@@ -367,17 +367,17 @@ Whoever makes a device could plant a backdoor, so each side may distrust the oth
 
 **Read first**
 
-- Towards neutral, safe, mutually-trusted compute · Mühlhäuser, 2026, community discussion paper
+- Neutrality · Y.M., 2026, community discussion paper
 - [A System Overview for Near-Term, Low-Trust AI Compute Verification](https://www.lesswrong.com/posts/fgvmKqRGvBteKeDoc/a-system-overview-for-near-term-low-trust-ai-compute) · Cankaya, 2026
 
 **Also raised in**
 
 - [Flexible Hardware-Enabled Guarantees, Part III: International Security Applications](https://arxiv.org/abs/2506.15100) · Aarne, Petrie, 2025
 - [Mechanisms to Verify International Agreements About AI Development](https://arxiv.org/abs/2506.15867) · Scher, Thiergart, 2024
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
 - [Requests for Discussion on AI infrastructure security and AI verification](https://projects.aisecurity.forum/) · AI Security Forum, 2025
-- Research Priorities for AI Compute Verification · Petrie, 2026, community discussion paper
+- [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026
 - [Verification for International AI Governance](https://aigi.ox.ac.uk/publications/verification-for-international-ai-governance/) · Harack, Trager, … Awad et al., 2025
+- Workshop · J.P., 2026, community discussion paper
 
 **Related problems**
 
@@ -410,16 +410,16 @@ Checking equipment can be altered while it is made, shipped, installed or used. 
 **Read first**
 
 - [A System Overview for Near-Term, Low-Trust AI Compute Verification](https://www.lesswrong.com/posts/fgvmKqRGvBteKeDoc/a-system-overview-for-near-term-low-trust-ai-compute) · Cankaya, 2026
-- Towards neutral, safe, mutually-trusted compute · Mühlhäuser, 2026, community discussion paper
+- Neutrality · Y.M., 2026, community discussion paper
 
 **Also raised in**
 
-- Concrete Verification Projects · Mühlhäuser, 2026, community discussion paper
 - [Flexible Hardware-Enabled Guarantees, Part I: Overview](https://arxiv.org/abs/2506.15093) · Petrie, Aarne, Ammann, Dalrymple, 2025
 - [Flexible Hardware-Enabled Guarantees, Part III: International Security Applications](https://arxiv.org/abs/2506.15100) · Aarne, Petrie, 2025
-- Off-Chip Compute Verification · Baker, Friedman, Reuter, Harack, 2026, community discussion paper
+- Off-chip · M.B., A.F., D.R., B.H., 2026, community discussion paper
+- Projects · Y.M., 2026, community discussion paper
 - [Requests for Discussion on AI infrastructure security and AI verification](https://projects.aisecurity.forum/) · AI Security Forum, 2025
-- Research Priorities for AI Compute Verification · Petrie, 2026, community discussion paper
+- [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026
 - [Verification Plan (AI 2040)](https://ai-2040.com/supplements/verification-plan) · Dean, 2026
 - [Verification for International AI Governance](https://aigi.ox.ac.uk/publications/verification-for-international-ai-governance/) · Harack, Trager, … Awad et al., 2025
 
@@ -452,7 +452,7 @@ Checking may depend on hundreds to hundreds of thousands of network taps spread 
 
 - [A System Overview for Near-Term, Low-Trust AI Compute Verification](https://www.lesswrong.com/posts/fgvmKqRGvBteKeDoc/a-system-overview-for-near-term-low-trust-ai-compute) · Cankaya, 2026
 - [Four Institutions for Governing and Developing Frontier AI](https://arxiv.org/abs/2507.06379) · Belfield, 2025
-- Off-Chip Compute Verification · Baker, Friedman, Reuter, Harack, 2026, community discussion paper
+- Off-chip · M.B., A.F., D.R., B.H., 2026, community discussion paper
 - [Verification Plan (AI 2040)](https://ai-2040.com/supplements/verification-plan) · Dean, 2026
 - [Verification for International AI Governance](https://aigi.ox.ac.uk/publications/verification-for-international-ai-governance/) · Harack, Trager, … Awad et al., 2025
 
@@ -481,11 +481,11 @@ Even if the devices work, they must be made, installed and tested across many da
 **Also raised in**
 
 - [Compute Verification FAQs](https://nacicankaya.substack.com/p/compute-verification-faqs) · Cankaya, 2026
-- Off-Chip Compute Verification · Baker, Friedman, Reuter, Harack, 2026, community discussion paper
+- Off-chip · M.B., A.F., D.R., B.H., 2026, community discussion paper
+- Proposals · R.D., 2026, community discussion paper
 - [Requests for Discussion on AI infrastructure security and AI verification](https://projects.aisecurity.forum/) · AI Security Forum, 2025
 - [The Compute Verification Post](https://firstscattering.com/p/the-compute-verification-post) · Hausenloy, Li, 2026
 - [Verification Plan (AI 2040)](https://ai-2040.com/supplements/verification-plan) · Dean, 2026
-- Verification Proposals · Dean, 2026, community discussion paper
 - [Verification SITREP (AI 2040 Plan A)](https://amododesign.com/ai-verification/plan-a-sitrep/) · Amodo, 2026
 - [Verifying International Agreements on AI: Six Layers of Verification for Rules on Large-Scale AI Development and Deployment](https://arxiv.org/abs/2507.15916) · Baker, Kulp, Marks, Brundage, Heim, 2025
 
@@ -510,13 +510,13 @@ Checking a developer's claims means running software on its data. If that softwa
 
 **Read first**
 
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
-- Off-Chip Compute Verification · Baker, Friedman, Reuter, Harack, 2026, community discussion paper
+- Workshop · J.P., 2026, community discussion paper
+- Off-chip · M.B., A.F., D.R., B.H., 2026, community discussion paper
 
 **Also raised in**
 
-- Research Priorities for AI Compute Verification · Petrie, 2026, community discussion paper
-- Towards neutral, safe, mutually-trusted compute · Mühlhäuser, 2026, community discussion paper
+- Neutrality · Y.M., 2026, community discussion paper
+- [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026
 - [Verification for International AI Governance](https://aigi.ox.ac.uk/publications/verification-for-international-ai-governance/) · Harack, Trager, … Awad et al., 2025
 
 **Related problems**
@@ -535,13 +535,13 @@ A small device attached to each server could sign and time-stamp short records o
 
 **What progress would look like.** A signing device runs on a working AI server without using a needed slot or noticeably slowing its work.
 
-**Status: Posed.** Notes from the Near-term Verification Workshop describe the idea and its basic needs. No detailed design or prototype has been reported, and how to attach the device without using a needed slot is unanswered.
+**Status: Posed.** Notes from a community workshop describe the idea and its basic needs. No detailed design or prototype has been reported, and how to attach the device without using a needed slot is unanswered.
 
 **Bears on:** correctness; tooling
 
 **Read first**
 
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
+- Workshop · J.P., 2026, community discussion paper
 
 **Related problems**
 
@@ -563,14 +563,14 @@ Checking AI work can mean sending confidential data and code into a secured serv
 **Read first**
 
 - [A System Overview for Near-Term, Low-Trust AI Compute Verification](https://www.lesswrong.com/posts/fgvmKqRGvBteKeDoc/a-system-overview-for-near-term-low-trust-ai-compute) · Cankaya, 2026
-- Towards neutral, safe, mutually-trusted compute · Mühlhäuser, 2026, community discussion paper
+- Neutrality · Y.M., 2026, community discussion paper
 
 **Also raised in**
 
 - [All Hands on Deck to Build the Datacenter Lie Detector](https://nacicankaya.substack.com/p/all-hands-on-deck-to-build-the-datacenter) · Cankaya, 2026
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
-- Research Priorities for AI Compute Verification · Petrie, 2026, community discussion paper
+- [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026
 - [Verification for International AI Governance](https://aigi.ox.ac.uk/publications/verification-for-international-ai-governance/) · Harack, Trager, … Awad et al., 2025
+- Workshop · J.P., 2026, community discussion paper
 
 **Related problems**
 

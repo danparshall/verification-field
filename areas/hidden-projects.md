@@ -34,8 +34,8 @@ A secret data center still needs chips, cooling and other equipment, and someone
 
 **Also raised in**
 
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
 - [Verification Methods for International AI Agreements](https://arxiv.org/abs/2408.16074) · Wasil, Reed, Miller, Barnett, 2024
+- Workshop · J.P., 2026, community discussion paper
 
 **Related problems**
 
@@ -56,13 +56,12 @@ Checks on declared data centers say nothing about sites nobody has declared. A c
 
 **Read first**
 
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
+- Workshop · J.P., 2026, community discussion paper
 - [An International Agreement to Prevent the Premature Creation of Artificial Superintelligence](https://arxiv.org/abs/2511.10783) · Scher, Abeyta et al., 2025
 - [Verification for International AI Governance](https://aigi.ox.ac.uk/publications/verification-for-international-ai-governance/) · Harack, Trager, … Awad et al., 2025
 
 **Also raised in**
 
-- Concrete Verification Projects · Mühlhäuser, 2026, community discussion paper
 - [Covert AI Projects (AI 2040)](https://ai-2040.com/supplements/covert-ai-projects) · Halstead, Larsen, 2026
 - [Flexible Hardware-Enabled Guarantees, Part III: International Security Applications](https://arxiv.org/abs/2506.15100) · Aarne, Petrie, 2025
 - [Four Institutions for Governing and Developing Frontier AI](https://arxiv.org/abs/2507.06379) · Belfield, 2025
@@ -70,8 +69,9 @@ Checks on declared data centers say nothing about sites nobody has declared. A c
 - [How to Catch a GPU](https://arxiv.org/abs/2607.22619) · Koopmanschap, Barten, 2026
 - [Mechanisms to Verify International Agreements About AI Development](https://arxiv.org/abs/2506.15867) · Scher, Thiergart, 2024
 - [Nuclear Arms Control Verification and Lessons for AI Treaties](https://arxiv.org/abs/2304.04123) · Baker, 2023
-- Off-Chip Compute Verification · Baker, Friedman, Reuter, Harack, 2026, community discussion paper
-- Research Priorities for AI Compute Verification · Petrie, 2026, community discussion paper
+- Off-chip · M.B., A.F., D.R., B.H., 2026, community discussion paper
+- Projects · Y.M., 2026, community discussion paper
+- [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026
 - [The Compute Verification Post](https://firstscattering.com/p/the-compute-verification-post) · Hausenloy, Li, 2026
 
 **Related problems**
@@ -122,8 +122,8 @@ When other checks fail, someone must still be looking for hidden data centers an
 **Read first**
 
 - [The Compute Verification Post](https://firstscattering.com/p/the-compute-verification-post) · Hausenloy, Li, 2026
-- Near-term Verification Workshop · Petrie, 2026, community discussion paper
-- Concrete Verification Projects · Mühlhäuser, 2026, community discussion paper
+- Workshop · J.P., 2026, community discussion paper
+- Projects · Y.M., 2026, community discussion paper
 
 **Related problems**
 

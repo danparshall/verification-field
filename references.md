@@ -31,6 +31,7 @@ The 44 documents that raise the problems on this list.
 - [Open Problems in Technical AI Governance](https://arxiv.org/abs/2407.14981) · Reuel, Bucknall et al., 2025
 - [Proving the Negative](https://warontherocks.com/proving-the-negative-three-warnings-from-arms-control-for-the-age-of-ai/) · Daley, 2026
 - [Requests for Discussion on AI infrastructure security and AI verification](https://projects.aisecurity.forum/) · AI Security Forum, 2025
+- [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026
 - [Secure, Governable Chips](https://www.cnas.org/publications/reports/secure-governable-chips) · Aarne, Fist, Withers, 2024
 - [The Compute Verification Post](https://firstscattering.com/p/the-compute-verification-post) · Hausenloy, Li, 2026
 - [Verifiable Semiconductor Manufacturing](https://aigi.ox.ac.uk/publications/verifiable-semiconductor-manufacturing/) · Ilhan, Withers, Gietz, Harack, 2026
@@ -44,16 +45,15 @@ The 44 documents that raise the problems on this list.
 
 ## Community discussion papers
 
-These are working documents without a public version we can link to. If one is yours, tell us if you would like a link added, or would rather it were not listed.
+These are working documents without a public version, so they are listed only by their authors' initials and a one-word label. If one is yours, tell us if you would like it cited in full, or would rather it were not listed.
 
-- Concrete Verification Projects · Mühlhäuser, 2026
-- Near-term Verification Workshop · Petrie, 2026
-- Notes on Verification Strategy · Dean, 2026
-- Off-Chip Compute Verification · Baker, Friedman, Reuter, Harack, 2026
-- Prospects for CC based AI Verification in International Contexts · Mühlhäuser, 2026
-- Research Priorities for AI Compute Verification · Petrie, 2026
-- Towards neutral, safe, mutually-trusted compute · Mühlhäuser, 2026
-- Verifiable Compute Accounting on Untrusted Hardware using Proof of Memory · Reuter, Karvonen, 2025
-- Verification Proposals · Dean, 2026
+- Attestation · Y.M., 2026
+- Memory · D.R., A.K., 2025
+- Neutrality · Y.M., 2026
+- Off-chip · M.B., A.F., D.R., B.H., 2026
+- Projects · Y.M., 2026
+- Proposals · R.D., 2026
+- Strategy · R.D., 2026
+- Workshop · J.P., 2026
 
 [Open an issue](https://github.com/danparshall/verification-field/issues), or write to dan@canaryinstitute.ai.
