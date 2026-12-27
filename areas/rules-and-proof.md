@@ -146,7 +146,7 @@ Some proposals verify AI agreements through chips, partly because algorithms and
 - [Removing dangerous abilities from models so that they stay removed](models-and-use.md#models-13): Limits on computing cannot reach small-scale changes to freely available models, so removing dangerous abilities before release may have to cover that gap.
 - [Deciding how long a halt must last and what ends it](rules-and-proof.md#treaty-21): A halt enforced through computing limits can last only as long as those limits still control the dangerous kinds of AI.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Decentralized Training of Foundation Models in Heterogeneous Environments](https://doi.org/10.48550/arxiv.2206.01288) · Binhang Yuan, Yongjun He, Jared Quincy Davis et al., 2022
 
@@ -193,7 +193,7 @@ Tracking and inspection rules need exact definitions of an AI chip, a data cente
 - [Predicting whether companies will evade or move away from computing rules](institutions.md#institutions-07): Which chips and data centers a rule covers shapes what companies switch to, and past chip rules were rewritten after products just outside the limits proved nearly as useful.
 - [Checking that installed chips have required features and lack restricted ones](trusted-chips.md#trusted-03): Inspectors can check chip features only once the rules say exactly which chips are covered, and those definitions are useful only if inspectors can check them.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Decentralized Training of Foundation Models in Heterogeneous Environments](https://doi.org/10.48550/arxiv.2206.01288) · Binhang Yuan, Yongjun He, Jared Quincy Davis et al., 2022
 - [Heterogeneous Low-Bandwidth Pre-Training of LLMs](https://doi.org/10.48550/arxiv.2601.02360) · Yazan Obeidi, Amir Sarfi, Joel Lidin, Paul Janson, Eugene Belilovsky, 2026
@@ -242,7 +242,7 @@ An agreement must decide what verification can leave out: small clusters and ope
 - [Gathering scattered chips into a few monitored sites](chip-supply.md#supply-10): The size below which sites may stay unmonitored decides how many scattered chips must be moved, and the difficulty of moving them affects where that line can be set.
 - [Deciding which chips need built-in controls](hardware-limits.md#controls-17): Leaving some chips without built-in controls is acceptable only if the computing they provide is small enough to be safely left unmonitored.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Decentralized Training of Foundation Models in Heterogeneous Environments](https://doi.org/10.48550/arxiv.2206.01288) · Binhang Yuan, Yongjun He, Jared Quincy Davis et al., 2022
 - [Heterogeneous Low-Bandwidth Pre-Training of LLMs](https://doi.org/10.48550/arxiv.2601.02360) · Yazan Obeidi, Amir Sarfi, Joel Lidin, Paul Janson, Eugene Belilovsky, 2026

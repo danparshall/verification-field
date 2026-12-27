@@ -2,16 +2,28 @@
 
 [← The problems](README.md)
 
-- Conceived and overseen by Dan Parshall, Ph.D., a data scientist, using natural language processing methods together with AI models.
-- Under his direction, AI models read 44 documents on verifying AI agreements and picked out about 6,000 statements. These were grouped into problems, and the text of each one was drafted from them.
+Conceived and overseen by Dan Parshall, Ph.D., a data scientist, using natural language processing methods together with AI models.
+
+This breakdown used a combination of:
+
+- agent review
+- exact quotes checked mechanically via python script
+- problem statements formed from quotes and surrounding content
+- natural-language processing (TF-IDF and K-means) for topic grouping
+- human cross-checking of selected problem statements and grouping areas
+- de-duplication screening on cosine similarity, followed by agent review
+
+In numbers:
+
+- Under Dan Parshall's direction, AI models read 44 documents on verifying AI agreements and picked out about 6,000 statements.
 - Other model runs compared 206 of the 206 problems with the statements behind them: 198 matched. Most of the rest include a statement that belongs elsewhere.
 - 60 problems list related work from other fields, 108 papers in all. Models matched them from titles and abstracts.
 
 ## What has not been checked
 
-- Dan Parshall has read some of the problems. The list is public but unindexed, available for community feedback.
+- The list is public but unindexed, available for community feedback.
 - A problem is listed because one of the documents raises it. We have not searched the wider literature, so some may already be solved.
-- Nobody has checked the related papers by hand. A paper listed here does not mean that its authors work on AI, or have seen this site.
+- Dan Parshall checked many of the related papers' titles, but the papers themselves have not been individually reviewed. A paper listed here does not mean that its authors work on AI, or have seen this site.
 - The list is not complete. Some problems were left out of this version, so the numbering has gaps.
 
 ## What each problem bears on

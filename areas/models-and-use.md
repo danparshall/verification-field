@@ -168,7 +168,7 @@ A developer could test one model and then run another, or remove safety training
 - [Verifying AI in mobile deployments, such as weapons](models-and-use.md#models-05): The same question for models in general: is the model in use the one that was tested?
 - [The performance cost of confidential computing for large AI workloads](trusted-chips.md#trusted-19): Running everything in protected hardware could prove which model is in use, but whether operators can afford that depends on how much it slows them.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Laminator: Verifiable ML Property Cards using Hardware-assisted Attestations](https://doi.org/10.1145/3714393.3726492) · Vasisht Duddu, Oskari Järvinen, Lachlan J. Gunn, N. Asokan, 2024
 
@@ -336,7 +336,7 @@ Rules may forbid training on some data, such as dangerous biological data, or li
 - [Stopping users from copying a model through its answers](secrets.md#secrecy-11): Copying a model by training on its answers may be hard to detect afterwards, which makes preventing it at the source more important, and the reverse.
 - [Moving data safely between the operator and the checking servers](monitoring-equipment.md#equipment-19): Showing what data a model was trained on requires the checker to receive the data really used, although some of it is usually deleted soon after.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Data Taggants: Dataset Ownership Verification via Harmless Targeted Data Poisoning](https://arxiv.org/abs/2410.09101) · Wassim Bouaziz, Nicolas Usunier, El-Mahdi El-Mhamdi, 2024
 - [Do Membership Inference Attacks Work on Large Language Models?](https://doi.org/10.48550/arxiv.2402.07841) · Michael Duan, Anshuman Suri, Niloofar Mireshghallah et al., 2024
@@ -392,7 +392,7 @@ The code of AI algorithms may hide ways around the rules, so someone has to revi
 - [Whether AI systems can be trusted to carry out verification](field-readiness.md#readiness-12): Using AI systems as inspectors is viable only if the code and models they review cannot trick or subvert them.
 - [Deciding which workloads, code and models should be approved](hardware-limits.md#controls-22): Approving code and models requires reviewers who can spot hidden violations, so the approval process is only as good as the people and tools doing the review.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](https://arxiv.org/abs/2406.13352) · Edoardo Debenedetti, Jie Zhang, Mislav Balunović, Luca Beurer-Kellner, Marc Fischer, Florian Tramèr, 2024
 
@@ -494,7 +494,7 @@ AI agents use tools, keep memory and take long series of actions quickly, someti
 - [Stopping AI systems from escaping or attacking their host computers](secrets.md#secrecy-12): Limits on what AI agents may do and see are part of what must hold if an agent tries to escape or attack its host computers.
 - [Measuring what AI agents can do and what risks they pose](models-and-use.md#models-24): Deciding which permissions and oversight an AI agent needs depends on measuring what it can do and how it may fail.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](https://arxiv.org/abs/2406.13352) · Edoardo Debenedetti, Jie Zhang, Mislav Balunović, Luca Beurer-Kellner, Marc Fischer, Florian Tramèr, 2024
 - [Custos: Practical Tamper-Evident Auditing of Operating Systems Using Trusted Execution](https://doi.org/10.14722/ndss.2020.24065) · Riccardo Paccagnella, Pubali Datta, Wajih Ul Hassan et al., 2020
@@ -526,7 +526,7 @@ One source says organizations are adopting AI systems faster than security teams
 - [Agreed AI security standards matched to the threats each component faces](secrets.md#secrecy-13): Security standards for AI need tests that show whether a system resists attack, and tests need standards that say what level of resistance is adequate.
 - [Whether AI systems can be trusted to carry out verification](field-readiness.md#readiness-12): AI systems can serve as auditors only if tests show that a party under review cannot easily manipulate them.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](https://arxiv.org/abs/2406.13352) · Edoardo Debenedetti, Jie Zhang, Mislav Balunović, Luca Beurer-Kellner, Marc Fischer, Florian Tramèr, 2024
 
@@ -550,7 +550,7 @@ People may need to know whether content was made by AI and by which system. Wate
 
 - [Verification for International AI Governance](https://aigi.ox.ac.uk/publications/verification-for-international-ai-governance/) · Harack, Trager, … Awad et al., 2025
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Evaluating the security of public surrogate watermark detectors](https://doi.org/10.1109/icassp49660.2025.10889821) · Chloé Imadache, Eva Giboulot, Teddy Furon, 2025
 
@@ -611,7 +611,7 @@ Building and running AI systems takes much energy, water and materials. Policyma
 
 - [Open Problems in Technical AI Governance](https://arxiv.org/abs/2407.14981) · Reuel, Bucknall et al., 2025
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [An experimental comparison of software-based power meters: focus on CPU and GPU](https://doi.org/10.1109/ccgrid57682.2023.00020) · Mathilde Jay, Vladimir Ostapenco, Laurent Lefevre, Denis Trystram, Anne-Cécile Orgerie, Benjamin Fichel, 2023
 - [Untangling GPU Power Consumption: Job-Level Inference in Cloud Shared Settings](https://doi.org/10.1145/3767295.3769333) · Pierre Jacquet, Maxime Agusti, Eddy Caron et al., 2026
@@ -697,7 +697,7 @@ AI agents plan, use tools and act over long sequences. One source says tests tha
 - [Defining which AI systems are dangerous enough to trigger controls](rules-and-proof.md#treaty-15): Rules on dangerous AI must cover new abilities of agents and groups of agents, which requires reliable ways to measure them.
 - [Stopping AI systems from escaping or attacking their host computers](secrets.md#secrecy-12): Defenses against AI agents escaping or attacking their hosts should be matched to what tests show those agents can do.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents](https://arxiv.org/abs/2406.13352) · Edoardo Debenedetti, Jie Zhang, Mislav Balunović, Luca Beurer-Kellner, Marc Fischer, Florian Tramèr, 2024
 

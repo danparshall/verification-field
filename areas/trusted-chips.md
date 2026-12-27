@@ -67,7 +67,7 @@ A backdoor is a hidden flaw put into a chip on purpose. It could let a chip give
 - [Agreeing how much certainty of compliance an agreement requires](rules-and-proof.md#treaty-06): No method can prove a chip has no backdoor, so the parties must decide how much leftover doubt about hardware they will accept.
 - [Producing chips under mutual oversight without exposing trade secrets](trusted-chips.md#trusted-04): Watching every design and production step together is one of the main ways to gain confidence that nobody planted a backdoor in a chip.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [A2: Analog Malicious Hardware](https://doi.org/10.1109/sp.2016.10) · Kaiyuan Yang, Matthew Hicks, Qing Dong, Todd Austin, Dennis Sylvester, 2016
 - [Hardware Trojan Insertion in Finalized Layouts: From Methodology to a Silicon Demonstration](https://doi.org/10.1109/tcad.2022.3223846) · Tiago D. Perez, Samuel Pagliarini, 2023
@@ -120,7 +120,7 @@ A verifier may hold a chip and its published design, yet have no proof that the 
 - [Making chip designs and design tools open enough to check](trusted-chips.md#trusted-05): A finished chip can be compared with its design only if enough of that design is open to the people checking.
 - [A chip and firmware testing lab whose findings rival states trust](trusted-chips.md#trusted-06): Looking for hidden changes in chips takes a specialist lab, and the lab's findings are only as good as the inspection methods available to it.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [A2: Analog Malicious Hardware](https://doi.org/10.1109/sp.2016.10) · Kaiyuan Yang, Matthew Hicks, Qing Dong, Todd Austin, Dennis Sylvester, 2016
 - [An Overview of Risk-Based EEE Counterfeit Part Detection Based on SAE AS6171](https://doi.org/10.31399/asm.cp.istfa2018p0051) · Michael H. Azarian, 2018
@@ -160,7 +160,7 @@ An agreement may require AI chips to carry certain design features, or forbid ot
 - [Deciding which chips need built-in controls](hardware-limits.md#controls-17): Deciding which chips must carry built-in controls sets what inspectors look for, and a requirement nobody can check at reported sites gives little assurance.
 - [Inspection rights that states will accept and actually use](institutions.md#institutions-09): Checking the features of installed chips needs physical access, so it depends on inspection rights that states accept and actually use.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Red Team vs. Blue Team: A Real-World Hardware Trojan Detection Case Study Across Four Modern CMOS Technology Generations](https://doi.org/10.1109/sp46215.2023.10179341) · Endres Puschner, Thorben Moos, Steffen Becker, Christian Kison, Amir Moradi, Christof Paar, 2023
 - [ViTaL: Verifying Trojan-Free Physical Layouts through Hardware Reverse Engineering](https://doi.org/10.1109/paine54418.2021.9707702) · Matthias Ludwig, Ann-Christin Bette, Bernhard Lippmann, 2021
@@ -226,7 +226,7 @@ If a chip's design is public, a party that distrusts the maker can look for back
 - [Finding hidden flaws in checking equipment from manufacture to use](monitoring-equipment.md#equipment-14): Finding flaws in checking equipment is easier when its chip designs are published, but factories and design owners may not agree to that.
 - [Designing security processors that rival parties can all trust](trusted-chips.md#trusted-07): A security processor that rivals can all inspect needs chip designs, design tools and factory processes that are open enough to check.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Trojan awakener: detecting dormant malicious hardware using laser logic state imaging (extended version)](https://doi.org/10.1007/s13389-023-00323-3) · Thilo Krachenfels, Jean-Pierre Seifert, Shahin Tajik, 2023
 
@@ -289,7 +289,7 @@ Some proposals put a dedicated security processor on or beside AI chips to carry
 - [Making chip designs and design tools open enough to check](trusted-chips.md#trusted-05): A security processor that rivals can all inspect needs chip designs, design tools and factory processes that are open enough to check.
 - [Setting and certifying a required level of chip hardware security](trusted-chips.md#trusted-29): A certification scheme could show that a security processor meets an agreed level, but someone must first design a processor worth certifying.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Security Verification of the OpenTitan Hardware Root of Trust](https://doi.org/10.1109/msec.2023.3251954) · Andres Meza, Francesco Restuccia, Jason Oberg, Dominic Rizzo, Ryan Kastner, 2023
 - [TNIC: A Trusted NIC Architecture](https://doi.org/10.48550/arxiv.2502.05338) · Dimitra Giantsidi, Julian Pritzi, Felix Gust, Antonios Katsarakis, Atsushi Koshiba, Pramod Bhatotia, 2025
@@ -356,7 +356,7 @@ A chip can sign reports with a secret key, showing which chip they came from. An
 - [Verifying how many AI chips factories make](chip-supply.md#supply-02): Monitors placed in factories to count chips could also record each chip's key, giving every party its own list to compare.
 - [Making signed reports from different makers' chips checkable by everyone](trusted-chips.md#trusted-21): Checking reports from different makers' chips requires a shared, trusted record of which keys belong to genuine chips.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Anti-BlUFf: towards counterfeit mitigation in IC supply chains using blockchain and PUF](https://doi.org/10.1007/s10207-020-00513-8) · Leonardo Aniello, Basel Halak, Peter Chai, Riddhi Dhall, Mircea Mihalea, Adrian Wilczynski, 2020
 - [Cloning Physically Unclonable Functions](https://doi.org/10.1109/hst.2013.6581556) · Clemens Helfmeier, Christian Boit, Dmitry Nedospasov, Jean-Pierre Seifert, 2013
@@ -395,7 +395,7 @@ A verifier wants a signed report that covers everything relevant on a chip: its 
 - [Making hardware refuse work outside an approved list or plan](hardware-limits.md#controls-04): Hardware that refuses unapproved work must first identify everything loaded on it, which is also what a complete signed report would show to outsiders.
 - [Showing from records that the declared or required code actually ran](declared-work.md#declared-14): A signed report of what was loaded does not show what was then computed, so both kinds of evidence are needed to confirm the declared work.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [On the TOCTOU Problem in Remote Attestation](https://doi.org/10.1145/3460120.3484532) · Ivan De Oliveira Nunes, Sashidhar Jakkamsetti, Norrathep Rattanavipanon, Gene Tsudik, 2021
 - [PURE: Using Verified Remote Attestation to Obtain Proofs of Update, Reset and Erasure in low-End Embedded Systems](https://doi.org/10.1109/iccad45719.2019.8942118) · Ivan de Oliveira Nunes, Karim Eldefrawy, Norrathep Rattanavipanon, Gene Tsudik, 2019
@@ -432,7 +432,7 @@ Confidential computing runs work in a protected part of a chip, hides code and d
 - [Proving the model in use is the one that was tested](models-and-use.md#models-04): Running everything in protected hardware could prove which model is in use, but whether operators can afford that depends on how much it slows them.
 - [Making confidential AI workloads practical to run in production](trusted-chips.md#trusted-22): Companies will run protected AI services in production only if the slowdown is acceptable, and real deployments would show what that slowdown is.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Benchmarking Confidential Computing Performance on NVIDIA Blackwell GPUs](https://doi.org/10.48550/arxiv.2608.26575) · Amean Asad, Ansgar Grunseid, 2026
 - [Characterization of GPU TEE Overheads in Distributed Data Parallel ML Training](https://doi.org/10.48550/arxiv.2501.11771) · Jonghyun Lee, Yongqin Wang, Rachit Rajat, Murali Annavaram, 2025
@@ -465,7 +465,7 @@ Some chips can run work in a protected area, called a trusted execution environm
 - [Getting countries to adopt matching rules for AI, chips and computing](institutions.md#institutions-06): Common formats for chip reports need countries to agree on shared hardware security standards, and matching rules are easier to apply when everyone can check the reports.
 - [Getting governments, AI companies and rival states working on verification early](field-readiness.md#readiness-04): US and Chinese chips cannot easily check each other's reports, so a shared method needs early technical work involving both countries.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Breaking and Provably Restoring Authentication: A Formal Analysis of SPDM 1.2 including Cross-Protocol Attacks](https://eprint.iacr.org/2024/2047) · Cas Cremers, Alexander Dax, Aurora Naska, 2024
 
@@ -490,7 +490,7 @@ Confidential computing runs work inside an isolated area of a chip that shields 
 - [The performance cost of confidential computing for large AI workloads](trusted-chips.md#trusted-19): Companies will run protected AI services in production only if the slowdown is acceptable, and real deployments would show what that slowdown is.
 - [Piloting verification in working facilities before a treaty depends on it](field-readiness.md#readiness-09): Pilots in real facilities would expose the practical barriers to protected AI computing, and tools that remove those barriers would make such pilots easier to run.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Attestable Build Chain: Enabling Trust in Reproducible Builds](https://doi.org/10.1109/dsn-w70714.2026.00051) · Kenichiro Muto, Kuniyasu Suzaki, 2026
 - [Benchmarking Confidential Computing Performance on NVIDIA Blackwell GPUs](https://doi.org/10.48550/arxiv.2608.26575) · Amean Asad, Ansgar Grunseid, 2026
@@ -582,7 +582,7 @@ Controls built into chips for an agreement must be updatable, because needs chan
 - [Evaluate the options for voting on and amending an agreement's rules](institutions.md#institutions-12): Voting rules for changing an agreement decide which updates chips should accept, and the chips' approval process must match so neither can be used to weaken it.
 - [Limiting what future rules on deployed chips may require](hardware-limits.md#controls-12): Limiting what any future rule on a chip may say would reduce the harm if one party gained control of the update process.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [CHAINIAC: Proactive Software-Update Transparency via Collectively Signed Skipchains and Verified Builds](https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/nikitin) · Kirill Nikitin, Eleftherios Kokoris-Kogias, Philipp Jovanovic et al., 2017
 - [PURE: Using Verified Remote Attestation to Obtain Proofs of Update, Reset and Erasure in low-End Embedded Systems](https://doi.org/10.1109/iccad45719.2019.8942118) · Ivan de Oliveira Nunes, Karim Eldefrawy, Norrathep Rattanavipanon, Gene Tsudik, 2019
@@ -640,7 +640,7 @@ Confidential computing runs work in a protected part of a chip and can give a si
 - [Judging which verification mechanisms are feasible and most promising](field-readiness.md#readiness-06): Which chips support protected computing, and when, largely decides whether verification methods that depend on it are realistic options.
 - [Covering existing and consumer chips that lack built-in controls](chip-supply.md#supply-11): Chips without protected computing cannot give trustworthy signed reports, so knowing which ones lack it shows how many existing chips need another kind of check.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Blueprint, Bootstrap, and Bridge: A Security Look at NVIDIA GPU Confidential Computing](https://arxiv.org/abs/2507.02770) · Zhongshu Gu, Enriquillo Valdez, Salman Ahmed et al., 2025
 - [Confidential Computing on Heterogeneous CPU-GPU Systems: Survey and Future Directions](https://doi.org/10.1145/3793532) · Qifan Wang, David Oswald, 2026

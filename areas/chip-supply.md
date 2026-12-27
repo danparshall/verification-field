@@ -56,7 +56,7 @@ Checks on how chips are used only cover the chips that inspectors know about. Ch
 - [Showing convincingly that a country has no secret AI infrastructure](hidden-projects.md#covert-06): A country can hardly show it has no secret data centers while many existing chips are uncounted, so a credible chip count is a key part of the evidence.
 - [Building the capacity to search for secret compute](hidden-projects.md#covert-11): Searching now for existing chips and their owners needs dedicated analysts, and their early findings would give later searches for secret sites a starting point.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [A Hurdle Approach to Modeling Audit Samples with Partial Misstatements](https://doi.org/10.31234/osf.io/b8tu2_v2) · Koen Derks, jacques de swart, ruud wetzels, 2025
 - [Risk-limiting Financial Audits via Weighted Sampling without Replacement](https://arxiv.org/abs/2305.06884) · Shubhanshu Shekhar, Ziyu Xu, Zachary C. Lipton, Pierre J. Liang, Aaditya Ramdas, 2023
@@ -194,7 +194,7 @@ One source says a deal is stable only if neither side can have built a large hid
 - [Tracing secret data centers through suppliers, purchases and financial records](hidden-projects.md#covert-03): Following purchases and payments can show both where smuggled chips went and which secret data center they were bought for.
 - [Judging whether to trade access to chips for oversight](institutions.md#institutions-28): Access to chips is a weak reward for accepting oversight if countries can get them through smuggling, so detecting smuggled chips supports the bargain.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Dodging Trade Sanctions? Evidence from Military Goods](https://doi.org/10.2139/ssrn.5193145) · Lisa Scheckenhofer, Feodora Teti, Joschka Wanner, 2025
 

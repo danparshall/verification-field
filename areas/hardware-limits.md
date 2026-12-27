@@ -317,7 +317,7 @@ Many proposals assume chips that can meter their own use, require a licence or b
 - [Keeping an agreement stable when states fear being overtaken](institutions.md#institutions-02): One idea for keeping an agreement stable is that each side can shut off the other's computing, which would need remote off-switches that actually work.
 - [Designing shared emergency powers over AI that states cannot misuse](institutions.md#institutions-18): Shared emergency powers to pause AI need technical means of switching chips off, and those means are acceptable only with rules that prevent misuse.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Confidential Computing on Heterogeneous CPU-GPU Systems: Survey and Future Directions](https://doi.org/10.1145/3793532) · Qifan Wang, David Oswald, 2026
 - [EM-Fault It Yourself: Building a Replicable EMFI Setup for Desktop and Server Hardware](https://doi.org/10.1109/paine56030.2022.10014927) · Niclas Kuhnapfel, Robert Buhren, Hans Niklas Jacob, Thilo Krachenfels, Christian Werling, Jean-Pierre Seifert, 2022
@@ -363,7 +363,7 @@ Whoever can approve training runs, license chips or update their rules can also 
 - [Agreeing who sits on the governing council and how it votes](institutions.md#institutions-11): If several parties must sign off training runs or chip updates, the political choice of who votes and who can block has to be built into the technical design.
 - [Protecting the off-chip keys that control many chips from theft](trusted-chips.md#trusted-27): If several parties must sign each action, one stolen key is not enough to defeat the controls on a whole fleet of chips.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [CHAINIAC: Proactive Software-Update Transparency via Collectively Signed Skipchains and Verified Builds](https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/nikitin) · Kirill Nikitin, Eleftherios Kokoris-Kogias, Philipp Jovanovic et al., 2017
 - [TNIC: A Trusted NIC Architecture](https://arxiv.org/abs/2502.05338) · Dimitra Giantsidi, Julian Pritzi, Felix Gust, Antonios Katsarakis, Atsushi Koshiba, Pramod Bhatotia, 2025
@@ -435,7 +435,7 @@ A flexHEG (flexible hardware-enabled guarantee) is a proposed tamper-evident dev
 - [Getting chips with built-in controls into wide use in time](hardware-limits.md#controls-27): A working device is the first step; whether it helps an agreement also depends on how many years pass before enough chips in use carry it.
 - [Checking declared workloads live, on the device, across large clusters](hardware-limits.md#controls-14): A trusted device beside the AI chip is useful only with logic that can check the work, and that logic determines how fast and complex the device must be.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Security Verification of the OpenTitan Hardware Root of Trust](https://doi.org/10.1109/msec.2023.3251954) · Andres Meza, Francesco Restuccia, Jason Oberg, Dominic Rizzo, Ryan Kastner, 2023
 - [TNIC: A Trusted NIC Architecture](https://doi.org/10.48550/arxiv.2502.05338) · Dimitra Giantsidi, Julian Pritzi, Felix Gust, Antonios Katsarakis, Atsushi Koshiba, Pramod Bhatotia, 2025
@@ -463,7 +463,7 @@ Even with a trusted device beside the AI chip, someone must write the logic that
 - [Independently verifying the total computing behind a model](workload-kind.md#workload-09): Combining records from devices beside many chips without double counting is one way to verify independently the total computing behind a model.
 - [Building a working flexHEG device for leading AI chips](hardware-limits.md#controls-13): A trusted device beside the AI chip is useful only with logic that can check the work, and that logic determines how fast and complex the device must be.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Xtrace: High-Fidelity GPU Intra-Kernel Tracing via Binary-Level Instruction Splicing](https://doi.org/10.48550/arxiv.2609.28769) · Zhuobin Huang, Kai Zhang, Weihao Cui et al., 2026
 
@@ -734,7 +734,7 @@ Chips that enforce rules will need updates, because agreements evolve and flaws 
 - [Deciding who may license, update or switch off chips remotely](institutions.md#institutions-13): Making old rules expire pushes owners to install updates, but a dispute over who approves the next update could then lock down every chip.
 - [Ruling out exploitable flaws in the firmware and software of trusted chips](trusted-chips.md#trusted-11): Because flaws in chip software will still be found after release, safe and timely updates are needed, and each update could also introduce new flaws.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [CHAINIAC: Proactive Software-Update Transparency via Collectively Signed Skipchains and Verified Builds](https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/nikitin) · Kirill Nikitin, Eleftherios Kokoris-Kogias, Philipp Jovanovic et al., 2017
 - [PURE: Using Verified Remote Attestation to Obtain Proofs of Update, Reset and Erasure in low-End Embedded Systems](https://doi.org/10.1109/iccad45719.2019.8942118) · Ivan de Oliveira Nunes, Karim Eldefrawy, Norrathep Rattanavipanon, Gene Tsudik, 2019

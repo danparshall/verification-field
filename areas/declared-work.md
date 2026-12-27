@@ -70,7 +70,7 @@ An operator says a cluster only runs a declared model for users. In an AI slowdo
 - [Piloting verification in working facilities before a treaty depends on it](field-readiness.md#readiness-09): Rechecking samples of AI services has early versions but has not been shown at commercial scale, which only trials in working facilities can settle.
 - [Building network taps fast enough for AI training traffic](monitoring-equipment.md#equipment-10): Checking AI services by rerunning samples starts from traffic copied by network taps, so the taps must work at commercial scale without slowing the service.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Seal, Then Sample: Sampled Layerwise Proofs for Verifiable LLM Inference from GPT-2 to 70B](https://arxiv.org/abs/2609.27367) · Youki Lim, Sam Yong, 2026
 - [zkGPT: An Efficient Non-interactive Zero-knowledge Proof Framework for LLM Inference](https://eprint.iacr.org/2025/1184) · Wenjie Qu, Yijun Sun, Xuanming Liu et al., 2025
@@ -109,7 +109,7 @@ A verifier cannot repeat all of an operator's work, so it repeats a random sampl
 - [Evaluate the options for how surely and quickly to detect violations](rules-and-proof.md#treaty-07): How much work must be rechecked depends on the violation size, detection chance and speed chosen, and the cost of rechecking limits which choices are affordable.
 - [Agreeing how much certainty of compliance an agreement requires](rules-and-proof.md#treaty-06): The certainty the parties demand sets how much work must be rechecked, and the cost of rechecking shows them what that certainty costs.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Sweeter than SUITE: Supermartingale Stratified Union-Intersection Tests of Elections](https://arxiv.org/abs/2207.03379) · Jacob V. Spertus, Philip B. Stark, 2022
 
@@ -217,7 +217,7 @@ Checking work by running it again is simplest when an honest rerun gives the sam
 - [Telling honest errors and differences apart from cheating](declared-work.md#declared-08): The more exactly honest work can be repeated, the fewer innocent mismatches there are for a cheater to hide among.
 - [Inference recomputation that keeps up with frontier models in production](declared-work.md#declared-01): Rerunning samples of a production service is simpler and harder to cheat when the original computation can be repeated exactly.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Accelerating the Mitigation of LLM Inference Nondeterminism Across GPU Architectures](https://doi.org/10.48550/arxiv.2609.25624) · Liam Cooper, Shinnung Jeong, Hyeran Jeon, Jeffrey Young, Hyesoon Kim, 2026
 - [Algorithms for Efficient Reproducible Floating Point Summation](https://doi.org/10.1145/3389360) · Willow Ahrens, James Demmel, Hong Diep Nguyen, 2020
@@ -260,7 +260,7 @@ A verifier may want to rerun work on its own, different chips. The same code can
 - [Building checking hardware when rivals distrust each other's chips](monitoring-equipment.md#equipment-13): If work can be reproduced on different chips, each rival can check with hardware it trusts and need not rely on the other's chips.
 - [Getting governments, AI companies and rival states working on verification early](field-readiness.md#readiness-04): Rival states may not trust one supplier's chips, so reproducing work across chip types affects whether both could accept the same checking method.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Accelerating the Mitigation of LLM Inference Nondeterminism Across GPU Architectures](https://doi.org/10.48550/arxiv.2609.25624) · Liam Cooper, Shinnung Jeong, Hyeran Jeon, Jeffrey Young, Hyesoon Kim, 2026
 - [Algorithms for Efficient Reproducible Floating Point Summation](https://doi.org/10.1145/3389360) · Willow Ahrens, James Demmel, Hong Diep Nguyen, 2020
@@ -297,7 +297,7 @@ A check can fail when nobody cheated, for example because of a hardware fault, a
 - [Evaluate the options for how surely and quickly to detect violations](rules-and-proof.md#treaty-07): How well honest errors can be told from cheating sets the false alarm rate, which parties must weigh against speed and certainty of detection.
 - [Choosing responses that deter violations without dangerous escalation](institutions.md#institutions-17): Punishing a violation is safe and credible only if parties can tell that a failed check was cheating and not a malfunction.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [The GPU Resilience Lottery: Understanding and Taming Real-World Hardware Errors in Heterogeneous AI Infrastructure](https://doi.org/10.1145/3849815) · Xinkai Wang, Yunwei Li, Chao Li et al., 2026
 
@@ -339,7 +339,7 @@ To check whether training rules were kept, a verifier needs true records. A deve
 - [Verifying that a developer followed its safety case](models-and-use.md#models-23): Showing that a developer kept the training promises in its safety case requires training records that cannot be convincingly forged.
 - [Adding a trusted signing device to each AI server](monitoring-equipment.md#equipment-18): Signed, time-stamped records made while training runs would be harder to forge than records a developer hands over afterwards.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Founding Zero-Knowledge Proof of Training on Optimum Vicinity](https://doi.org/10.1145/3719027.3744862) · Gefei Tan, Adria Gascon, Sarah Meiklejohn, Mariana Raykova, Xiao Wang, Ning Luo, 2025
 - [Independence Tests for Language Models](https://doi.org/10.48550/arxiv.2502.12292) · Sally Zhu, Ahmed Ahmed, Rohith Kuditipudi, Percy Liang, 2025
@@ -387,7 +387,7 @@ A zero-knowledge proof could show that a computation was done correctly without 
 - [Turning AI policy goals into precise rules that can be checked](rules-and-proof.md#treaty-10): A cryptographic proof can only show a precisely stated technical claim, so policy goals must first be turned into rules of that kind.
 - [Building checking hardware when rivals distrust each other's chips](monitoring-equipment.md#equipment-13): Affordable cryptographic proofs would reduce the need for checking hardware that rivals both trust, which is itself hard to build.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Architecture-private Zero-knowledge Proof of Neural Networks](https://eprint.iacr.org/2025/2211) · Yanpei Guo, Zhanpeng Guo, Wenjie Qu, Jiaheng Zhang, 2025
 - [Founding Zero-Knowledge Proof of Training on Optimum Vicinity](https://doi.org/10.1145/3719027.3744862) · Gefei Tan, Adria Gascon, Sarah Meiklejohn, Mariana Raykova, Xiao Wang, Ning Luo, 2025
@@ -432,7 +432,7 @@ Operators want to protect their models, code and data, while a verifier needs ev
 - [Designing a neutral data center that rival states both trust](monitoring-equipment.md#equipment-07): A data center that rivals both trust could check secret models by rerunning them without handing them to the other side.
 - [Checks that reveal only whether the rules were kept](secrets.md#secrecy-01): Checking declared work while code, data and weights stay secret is the main test of whether a check can reveal only a yes or no.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Laminator: Verifiable ML Property Cards using Hardware-assisted Attestations](https://doi.org/10.1145/3714393.3726492) · Vasisht Duddu, Oskari Järvinen, Lachlan J. Gunn, N. Asokan, 2024
 
@@ -476,7 +476,7 @@ Many checks depend on a record made while AI work runs and inspected later. The 
 - [Verifying AI in mobile deployments, such as weapons](models-and-use.md#models-05): The same tool for AI work in general: logs a verifier can check later.
 - [Keeping computations secret while able to prove them completely later](trusted-chips.md#trusted-24): Proving past work later depends on a record made at the time that cannot be altered and does not reveal the work early.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Forward Security with Crash Recovery for Secure Logs](https://doi.org/10.1145/3631524) · Erik-Oliver Blass, Guevara Noubir, 2023
 
@@ -592,7 +592,7 @@ Checking that declared work is correct does not show that the declaration is com
 - [Agreeing how much certainty of compliance an agreement requires](rules-and-proof.md#treaty-06): A cluster can probably never be shown with full certainty to have done nothing extra, so parties must decide how much doubt they accept.
 - [Showing convincingly that a country has no secret AI infrastructure](hidden-projects.md#covert-06): Showing that known clusters did nothing extra and showing that no secret sites exist are both needed, since banned work can move to whichever is weaker.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [An Execution Fingerprint Dictionary for HPC Application Recognition](https://doi.org/10.1109/cluster48925.2021.00092) · Thomas Jakobsche, Nicolas Lachiche, Aurelien Cavelan, Florina M. Ciorba, 2021
 - [Empirical Evaluation of Memory-Erasure Protocols](https://arxiv.org/abs/2509.10224) · Reynaldo Gil-Pons, Sjouke Mauw, Rolando Trujillo-Rasua, 2025

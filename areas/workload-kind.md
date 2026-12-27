@@ -61,7 +61,7 @@ An inspector may know where a cluster is but not whether it is training a model,
 - [Evaluate the options for which AI activities to restrict or allow](rules-and-proof.md#treaty-14): Allowing only the running of existing models is a workable rule only if inspectors can tell that activity apart from training.
 - [Converting existing clusters so they can only serve approved models](hardware-limits.md#controls-01): Converting clusters so they can only run approved models would reduce the need to recognize training from outside signals; reliable recognition would make conversion less necessary.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [An Execution Fingerprint Dictionary for HPC Application Recognition](https://doi.org/10.1109/cluster48925.2021.00092) · Thomas Jakobsche, Nicolas Lachiche, Aurelien Cavelan, Florina M. Ciorba, 2021
 - [Characterization of high-resolution AI data center training workloads on single and multiple GPU nodes](https://doi.org/10.1038/s41597-026-07496-6) · Ahmed Abd Elaziz Elsayed, Abdullah Azhar Al-Obaidi, Hany E. Z. Farag, 2026
@@ -110,7 +110,7 @@ An agreement may allow flexible use of a known data center while banning some wo
 - [Deciding which workloads, code and models should be approved](hardware-limits.md#controls-22): One approach looks for banned work and the other approves permitted work in advance; both need a way to judge whether a given workload follows the rules.
 - [Checks that reveal only whether the rules were kept](secrets.md#secrecy-01): Searching a cluster's work for violations can expose model weights and code, so operators may refuse unless the check reveals only whether the rules were kept.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Cryptomining Detection in Container Clouds Using System Calls and Explainable Machine Learning](https://doi.org/10.1109/tpds.2020.3029088) · Rupesh Raj Karn, Prabhakar Kudva, Hai Huang, Sahil Suneja, Ibrahim M. Elfadel, 2021
 
@@ -175,7 +175,7 @@ Even if a regulator knows where large-scale computing is and who is using it, it
 - [Proving facts about computing use without revealing the workload](workload-kind.md#workload-04): If users could prove key facts about their computing without revealing the work, regulators would have less need to read private workloads.
 - [Closing gaps in legal powers to oversee AI and computing providers](institutions.md#institutions-20): Laws that give cloud providers a duty to report on customers work only as far as providers can learn what the computing is for.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [An Execution Fingerprint Dictionary for HPC Application Recognition](https://doi.org/10.1109/cluster48925.2021.00092) · Thomas Jakobsche, Nicolas Lachiche, Aurelien Cavelan, Florina M. Ciorba, 2021
 - [Recognizing HPC Workloads Based on Power Draw Signatures](https://doi.org/10.1109/candarw53999.2021.00053) · Sven Kohler, Lukas Wenzel, Max Plauth et al., 2021
@@ -212,7 +212,7 @@ A verifier could measure chips from outside and work out how many operations the
 - [Evaluate the options for how surely and quickly to detect violations](rules-and-proof.md#treaty-07): The size of the errors in outside estimates of computing determines how large a violation can be caught, how surely, and with how many false alarms.
 - [Building on-chip meters that count computing](workload-kind.md#workload-08): Outside measurement and counters built into chips are two routes to the same figure; better outside estimates would make new chip features less urgent.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Accurate and Convenient Energy Measurements for GPUs: A Detailed Study of NVIDIA GPU’s Built-In Power Sensor](https://doi.org/10.1109/sc41406.2024.00028) · Zeyu Yang, Karel Adamek, Wesley Armour, 2024
 - [Evaluating MFU as a Proxy for GPU Power for Energy-Aware Simulation of LLM Training](https://doi.org/10.48550/arxiv.2608.03880) · Niklas Enskat, Philipp Wiesner, 2026
@@ -283,7 +283,7 @@ Rules that set a threshold on training computing depend on a total that develope
 - [Proving facts about computing use without revealing the workload](workload-kind.md#workload-04): A private proof of how much computing a training run used would let outsiders confirm a developer's reported total without seeing its code or data.
 - [A standard way to count training computing](workload-kind.md#workload-10): A developer's total can be confirmed or disputed only if both sides agree on what counts as training computing and how to add it up.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [SoK: The Challenges, Pitfalls, and Perils of Using Hardware Performance Counters for Security](https://doi.org/10.1109/sp.2019.00021) · Sanjeev Das, Jan Werner, Manos Antonakakis, Michalis Polychronakis, Fabian Monrose, 2019
 

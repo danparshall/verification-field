@@ -436,7 +436,7 @@ Some proposed chips would run only approved work, take updated rules, or be swit
 - [Updating chip controls without letting one party weaken them](trusted-chips.md#trusted-26): Protecting chip updates from abuse by one party needs a named group of approvers, and choosing that group is a political question.
 - [Protecting the off-chip keys that control many chips from theft](trusted-chips.md#trusted-27): Whoever is given power to license or switch off chips must also guard the secret keys, since a thief could take over that power.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [CHAINIAC: Proactive Software-Update Transparency via Collectively Signed Skipchains and Verified Builds](https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/nikitin) · Kirill Nikitin, Eleftherios Kokoris-Kogias, Philipp Jovanovic et al., 2017
 

@@ -52,7 +52,7 @@ For checking past behavior, showing that tampering happened may be enough. To gu
 - [Deciding whether chips should enforce rules or only verify them](hardware-limits.md#controls-20): If hardware only has to provide evidence, showing that tampering happened may be enough; if it must enforce rules, it also has to disable itself or erase its keys.
 - [Resolving a suspected violation when the evidence is ambiguous](institutions.md#institutions-16): A tamper alarm may be a false one, so the parties need an agreed way to investigate it, and the false alarm rate decides how often that happens.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Secure Physical Enclosures from Covers with Tamper-Resistance](https://doi.org/10.46586/tches.v2019.i1.51-96) · Vincent Immler, Johannes Obermaier, Kuan Kuan Ng et al., 2018
 
@@ -85,7 +85,7 @@ AI chips often fail, and every repair opens the enclosure and gives a chance to 
 
 - [Building chip-group limits that owners cannot undo or bypass](hardware-limits.md#controls-08): Replacing broken chips can open a loophole both in sealed enclosures and in fixed chip groups, so both need a repair process that cheaters cannot exploit.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Revisiting Reliability in Large-Scale Machine Learning Research Clusters](https://doi.org/10.1109/hpca61900.2025.00096) · Apostolos Kokolis, Michael Kuchnik, John Hoffman et al., 2025
 - [The GPU Resilience Lottery: Understanding and Taming Real-World Hardware Errors in Heterogeneous AI Infrastructure](https://doi.org/10.1145/3849815) · Xinkai Wang, Yunwei Li, Chao Li et al., 2026
@@ -120,7 +120,7 @@ Containing an AI cluster physically could ensure that nothing enters or leaves u
 - [Choosing where shared verification facilities sit and who controls them](institutions.md#institutions-14): Secure rooms that both sides trust could allow checking inside one side's territory, which would reduce the need to find a neutral country.
 - [Verification equipment and facilities that cannot leak, steal or sabotage](secrets.md#secrecy-05): A secure room supplied by one side and used by the other is acceptable only if the host can confirm it contains nothing that leaks or sabotages.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Analysis of EMP Shielding with Multi-Layered Waveguide-Below-Cutoff Array Using Modified Shielding Effectiveness Equation](https://doi.org/10.5515/kjkiees.2017.28.6.452) · Sangin Kim, Yuna Kim, Jong-Gwan Yook, 2017
 - [Electromagnetic pulse shielding effectiveness of circular multi-waveguides for fluids](https://doi.org/10.1016/j.rinp.2020.102946) · Sangho Yoon, Kwan Jeong, Sohail Mumtaz, Eun Ha Choi, 2020
@@ -201,7 +201,7 @@ One way to check declared work is to repeat a random sample of it on a separate 
 - [Choosing where shared verification facilities sit and who controls them](institutions.md#institutions-14): Servers that repeat computations may sit under one side's control, so the location chosen determines how much physical tampering they must withstand.
 - [Verification equipment and facilities that cannot leak, steal or sabotage](secrets.md#secrecy-05): A checking server inside the operator's site must resist tampering by the operator and also be unable to leak the operator's secrets to the checker.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Confidential Computing on Heterogeneous CPU-GPU Systems: Survey and Future Directions](https://doi.org/10.1145/3793532) · Qifan Wang, David Oswald, 2026
 - [EM-Fault It Yourself: Building a Replicable EMFI Setup for Desktop and Server Hardware](https://doi.org/10.1109/paine56030.2022.10014927) · Niclas Kuhnapfel, Robert Buhren, Hans Niklas Jacob, Thilo Krachenfels, Christian Werling, Jean-Pierre Seifert, 2022
@@ -234,7 +234,7 @@ To check what a developer ran, a trusted cluster (a set of chips that both parti
 - [Reproducing work on hardware different from the operator's](declared-work.md#declared-07): A trusted cluster with different chips can check a developer's work only if results can be reproduced or fairly compared across chip types.
 - [Checking training, research and other varied work, not only inference](declared-work.md#declared-05): Checking training by repeating pieces of it needs a trusted cluster able to run that training, whatever chips the developer used.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Accelerating the Mitigation of LLM Inference Nondeterminism Across GPU Architectures](https://doi.org/10.48550/arxiv.2609.25624) · Liam Cooper, Shinnung Jeong, Hyeran Jeon, Jeffrey Young, Hyesoon Kim, 2026
 - [Algorithms for Efficient Reproducible Floating Point Summation](https://doi.org/10.1145/3389360) · Willow Ahrens, James Demmel, Hong Diep Nguyen, 2020
@@ -277,7 +277,7 @@ A network tap copies, samples or fingerprints (hashes) the data moving between m
 - [Explaining all of a cluster's network traffic from its declared work](declared-work.md#declared-15): Explaining all of a cluster's traffic requires recording it at full speed, and whether samples are enough for that decides how capable the taps must be.
 - [Inference recomputation that keeps up with frontier models in production](declared-work.md#declared-01): Checking AI services by rerunning samples starts from traffic copied by network taps, so the taps must work at commercial scale without slowing the service.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Configurable FPGA Packet Parser for Terabit Networks with Guaranteed Wire-Speed Throughput](https://doi.org/10.1145/3174243.3174250) · Jakub Cabal, Pavel Benáček, Lukáš Kekely, Michal Kekely, Viktor Puš, Jan Kořenek, 2018
 - [Hardware acceleration design of the SHA-3 for high throughput and low area on FPGA](https://doi.org/10.1007/s13389-023-00334-0) · Argyrios Sideris, Theodora Sanida, Minas Dasygenis, 2023
@@ -313,7 +313,7 @@ A network tap records the data passing in and out of an AI cluster, for example 
 - [Verification equipment and facilities that cannot leak, steal or sabotage](secrets.md#secrecy-05): A network monitor must be simple enough for the host to confirm that it cannot steal or sabotage, and for the checker to trust its records.
 - [Deciding which details of the checking methods should be public](rules-and-proof.md#treaty-19): Rivals can trust a network monitor more easily if its design is public, but publishing it may also show a cheater how to get around it.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [TNIC: A Trusted NIC Architecture](https://doi.org/10.48550/arxiv.2502.05338) · Dimitra Giantsidi, Julian Pritzi, Felix Gust, Antonios Katsarakis, Atsushi Koshiba, Pramod Bhatotia, 2025
 
@@ -348,7 +348,7 @@ Analog sensors measure power or other physical signals from AI chips. Placed nea
 - [Estimating operations performed from power, chip-hours and other outside measurements](workload-kind.md#workload-07): Estimating how much computing was done from power or other outside signals needs sensors that both sides believe, and the accuracy required shapes the sensor design.
 - [Telling training, inference and non-AI work apart from observable signals](workload-kind.md#workload-01): Knowing which physical signals separate training from other work tells sensor builders what to measure, and trusted sensors are needed to use those signals in practice.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [PowerSensor3: A Fast and Accurate Open Source Power Measurement Tool](https://doi.org/10.1109/ispass64960.2025.00028) · Steven van der Vlugt, Leon Oostrum, Gijs Schoonderbeek et al., 2025
 - [Taxonomy and Challenges of Out-of-Band Signal Injection Attacks and Defenses](https://arxiv.org/abs/1901.06935) · Ilias Giechaskiel, Kasper Bonne Rasmussen, 2019
@@ -388,7 +388,7 @@ Whoever makes a device could plant a backdoor, so each side may distrust the oth
 - [Designing security processors that rival parties can all trust](trusted-chips.md#trusted-07): A security processor that every rival trusts would reduce the need for duplicate devices from each side; without one, duplication matters more.
 - [Showing that a chip has no hidden backdoor](trusted-chips.md#trusted-01): If no chip can be shown free of backdoors, rivals must build checking equipment that stays reliable even when some of its chips are compromised.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Accelerating the Mitigation of LLM Inference Nondeterminism Across GPU Architectures](https://doi.org/10.48550/arxiv.2609.25624) · Liam Cooper, Shinnung Jeong, Hyeran Jeon, Jeffrey Young, Hyesoon Kim, 2026
 - [Algorithms for Efficient Reproducible Floating Point Summation](https://doi.org/10.1145/3389360) · Willow Ahrens, James Demmel, Hong Diep Nguyen, 2020

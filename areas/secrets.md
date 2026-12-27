@@ -80,7 +80,7 @@ A verifier needs to learn whether a rule was kept, and ideally nothing else. The
 - [Proving facts about computing use without revealing the workload](workload-kind.md#workload-04): Proving facts about computing use without showing the workload is one concrete case of a check that reveals only whether a rule was kept.
 - [Checking that a known cluster runs no work a rule bans](workload-kind.md#workload-03): Searching a cluster's work for violations can expose model weights and code, so operators may refuse unless the check reveals only whether the rules were kept.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [An Operational Approach to Information Leakage](https://doi.org/10.1109/tit.2019.2962804) · Ibrahim Issa, Aaron B. Wagner, Sudeep Kamath, 2020
 
@@ -166,7 +166,7 @@ A company or state may need to prove a claim about its AI work without showing t
 - [Turning AI policy goals into precise rules that can be checked](rules-and-proof.md#treaty-10): Cryptographic checks need rules stated as exact technical claims, so the precision of an agreement's rules limits which of them can be checked privately.
 - [Proving facts about computing use without revealing the workload](workload-kind.md#workload-04): Showing how much computing was used, or for what, without revealing the workload is a leading use for cryptographic proofs.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Architecture-private Zero-knowledge Proof of Neural Networks](https://eprint.iacr.org/2025/2211) · Yanpei Guo, Zhanpeng Guo, Wenjie Qu, Jiaheng Zhang, 2025
 - [Seal, Then Sample: Sampled Layerwise Proofs for Verifiable LLM Inference from GPT-2 to 70B](https://arxiv.org/abs/2609.27367) · Youki Lim, Sam Yong, 2026
@@ -253,7 +253,7 @@ Checking may place sensors, network taps, secure rooms or a computing cluster fr
 - [Moving data safely between the operator and the checking servers](monitoring-equipment.md#equipment-19): Data entering a checking server could be used to attack it or make it leak secrets, so safe input and leak-proof equipment must be designed together.
 - [Choosing where shared verification facilities sit and who controls them](institutions.md#institutions-14): Where a shared facility sits and who controls it decide who could tamper with it, so technical safeguards and political arrangements must be settled together.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [A generalized approach to estimation of memoryless covert channel information leakage capacity](https://doi.org/10.1016/j.array.2022.100131) · Baki Berkay Yilmaz, Nader Sehatbakhsh, Moumita Dey, Chia-Lin Cheng, Milos Prvulovic, Alenka Zajić, 2022
 
@@ -344,7 +344,7 @@ Weights are digital, so once stolen they can be copied without limit, and limits
 - [Vetting staff at AI companies against insider threats](secrets.md#secrecy-15): Trusted staff can get around technical defenses, so protecting model weights from capable states also requires careful vetting of the people with access.
 - [Deterring states from stealing or sabotaging AI systems](secrets.md#secrecy-17): Deterrence matters more while model weights cannot be fully protected, and stronger protection makes attacks costlier and less tempting.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Anti-Tamper Radio: System-Level Tamper Detection for Computing Systems](https://doi.org/10.1109/sp46214.2022.9833631) · Paul Staat, Johannes Tobisch, Christian Zenger, Christof Paar, 2022
 - [Blueprint, Bootstrap, and Bridge: A Security Look at NVIDIA GPU Confidential Computing](https://arxiv.org/abs/2507.02770) · Zhongshu Gu, Enriquillo Valdez, Salman Ahmed et al., 2025
@@ -526,7 +526,7 @@ Outsiders need a credible way to tell whether an AI developer is really secure. 
 - [Agreed AI security standards matched to the threats each component faces](secrets.md#secrecy-13): Auditors need an agreed standard to test against, and their attack tests show whether that standard asks for the right protections.
 - [Showing other countries that model weights are secure and unmoved](secrets.md#secrecy-09): Other countries can believe that model weights are well guarded only if security audits are credible, including to those who distrust the developer.
 
-**Related work from other fields** (matched by AI models, not checked by hand)
+**Related work from other fields** (matched by AI models; many titles checked by Dan Parshall, papers not individually reviewed)
 
 - [Truth-telling by Third-party Auditors and the Response of Polluting Firms: Experimental Evidence from India](https://doi.org/10.1093/qje/qjt024) · Esther Duflo, Michael Greenstone, Rohini Pande, Nicholas Ryan, 2013
 
