@@ -32,8 +32,9 @@ A secret data center still needs chips, cooling and other equipment, and someone
 - [Verifying International Agreements on AI: Six Layers of Verification for Rules on Large-Scale AI Development and Deployment](https://arxiv.org/abs/2507.15916) · Baker, Kulp, Marks, Brundage, Heim, 2025
 - [How to Catch a GPU](https://arxiv.org/abs/2607.22619) · Koopmanschap, Barten, 2026
 
-**Also raised in**
+**Also raised or discussed in**
 
+- [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026
 - [Verification Methods for International AI Agreements](https://arxiv.org/abs/2408.16074) · Wasil, Reed, Miller, Barnett, 2024
 - Workshop · J.P., 2026, community discussion paper
 
@@ -60,7 +61,7 @@ Checks on declared data centers say nothing about sites nobody has declared. A c
 - [An International Agreement to Prevent the Premature Creation of Artificial Superintelligence](https://arxiv.org/abs/2511.10783) · Scher, Abeyta et al., 2025
 - [Verification for International AI Governance](https://aigi.ox.ac.uk/publications/verification-for-international-ai-governance/) · Harack, Trager, … Awad et al., 2025
 
-**Also raised in**
+**Also raised or discussed in**
 
 - [Covert AI Projects (AI 2040)](https://ai-2040.com/supplements/covert-ai-projects) · Halstead, Larsen, 2026
 - [Flexible Hardware-Enabled Guarantees, Part III: International Security Applications](https://arxiv.org/abs/2506.15100) · Aarne, Petrie, 2025
@@ -125,6 +126,10 @@ When other checks fail, someone must still be looking for hidden data centers an
 - Workshop · J.P., 2026, community discussion paper
 - Projects · Y.M., 2026, community discussion paper
 
+**Also raised or discussed in**
+
+- [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026
+
 **Related problems**
 
 - [Bringing enough skilled people into verification work](field-readiness.md#readiness-01): Searching for secret computing needs trained analysts inside and outside government, so it depends on the wider effort to bring skilled people into this small field.
@@ -147,7 +152,7 @@ A covert project needs skilled people, so an agreement might require key researc
 - [Verification for International AI Governance](https://aigi.ox.ac.uk/publications/verification-for-international-ai-governance/) · Harack, Trager, … Awad et al., 2025
 - [AI 2040 Plan A — How You Can Help](https://amododesign.com/ai-verification/plan-a-recommendations/) · Amodo, 2026
 
-**Also raised in**
+**Also raised or discussed in**
 
 - [An International Agreement to Prevent the Premature Creation of Artificial Superintelligence](https://arxiv.org/abs/2511.10783) · Scher, Abeyta et al., 2025
 - [Mechanisms to Verify International Agreements About AI Development](https://arxiv.org/abs/2506.15867) · Scher, Thiergart, 2024
