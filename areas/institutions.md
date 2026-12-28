@@ -558,6 +558,7 @@ Monitoring will sometimes turn up something suspicious but not conclusive, such 
 - [Flexible Hardware-Enabled Guarantees, Part III: International Security Applications](https://arxiv.org/abs/2506.15100) · Aarne, Petrie, 2025
 - [Get Involved in Verification](https://ai-2040.com/supplements/verification-plan/get-involved) · AI 2040, 2026
 - [Mechanisms to Verify International Agreements About AI Development](https://arxiv.org/abs/2506.15867) · Scher, Thiergart, 2024
+- Memory · D.R., A.K., 2025, community discussion paper
 - [Nuclear Arms Control Verification and Lessons for AI Treaties](https://arxiv.org/abs/2304.04123) · Baker, 2023
 - [Proving the Negative](https://warontherocks.com/proving-the-negative-three-warnings-from-arms-control-for-the-age-of-ai/) · Daley, 2026
 - [Research Priorities for AI Compute Verification](https://github.com/JamesPetrie/VerificationResearchAgenda) · Petrie, 2026

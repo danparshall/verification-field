@@ -587,6 +587,7 @@ A small device attached to each server could sign and time-stamp short records o
 **Also raised or discussed in**
 
 - [Flexible Hardware-Enabled Guarantees, Part II: Technical Options](https://arxiv.org/abs/2506.03409) · Petrie, Aarne, 2025
+- Memory · D.R., A.K., 2025, community discussion paper
 
 **Related problems**
 
